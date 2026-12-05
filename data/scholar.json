@@ -1,0 +1,25 @@
+{
+ "citations": 44,
+ "h_index": 4,
+ "i10_index": 1,
+ "by_year": {
+  "2025": 2,
+  "2026": 35
+ },
+ "papers": 16,
+ "top": [
+  {
+   "title": "Collusion with competitive marginals: Price-level audits are blind by construction",
+   "citations": 18
+  },
+  {
+   "title": "What can latent world models know? physical parameter identifiability in multimodal predictive representations",
+   "citations": 9
+  },
+  {
+   "title": "Automorphism-induced non-canonicity in top-k explanations of graph neural networks",
+   "citations": 4
+  }
+ ],
+ "fetched": "2026-12-04"
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Path: 2020 Waterloo, B.Math.; 2023 Q Toys Canada, Co-founder &amp; CEO; 2024 Rapyuta, Robots, Tokyo; 2025 Carnegie Mellon, M.S. AI Systems; 2026 ByteDance, Language models; 2026 Eragon, Building agents">
+<style>
+.yr{font:600 13.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#9ca3af;letter-spacing:1.6px}
+.now{font:700 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#5b88bd;letter-spacing:2px}
+.org{font:700 18px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#0b1220;letter-spacing:-.3px}
+.role{font:400 14px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#4b5563}
+.track{stroke:#e5e7eb;stroke-width:2}
+.draw{stroke:#5b88bd;stroke-width:2;stroke-dasharray:940;stroke-dashoffset:940;animation:draw 1.6s cubic-bezier(.6,0,.2,1) .2s forwards}
+.node{opacity:0;animation:in .5s ease-out forwards}
+.pulse{fill:none;stroke:#5b88bd;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%{transform:scale(.8);opacity:.9}100%{transform:scale(2.4);opacity:0}}
+@media (prefers-reduced-motion:reduce){.draw{animation:none;stroke-dashoffset:0}.node{animation:none;opacity:1}.pulse{animation:none;opacity:0}}
+</style>
+<rect x="1" y="1" width="1198" height="248" rx="18" fill="#ffffff" stroke="#e5e7eb"/>
+<line class="track" x1="130" y1="112" x2="1070" y2="112"/>
+<line class="draw" x1="130" y1="112" x2="1070" y2="112"/>
+<g class="node" style="animation-delay:0.25s">
+<text class="yr" x="130" y="86" text-anchor="middle">2020</text><circle cx="130" cy="112" r="6" fill="#ffffff" stroke="#5b88bd" stroke-width="2.5"/>
+<text class="org" x="130" y="156" text-anchor="middle">Waterloo</text>
+<text class="role" x="130" y="180" text-anchor="middle">B.Math.</text></g><g class="node" style="animation-delay:0.47s">
+<text class="yr" x="318" y="86" text-anchor="middle">2023</text><circle cx="318" cy="112" r="6" fill="#ffffff" stroke="#5b88bd" stroke-width="2.5"/>
+<text class="org" x="318" y="156" text-anchor="middle">Q Toys Canada</text>
+<text class="role" x="318" y="180" text-anchor="middle">Co-founder &amp; CEO</text></g><g class="node" style="animation-delay:0.69s">
+<text class="yr" x="506" y="86" text-anchor="middle">2024</text><circle cx="506" cy="112" r="6" fill="#ffffff" stroke="#5b88bd" stroke-width="2.5"/>
+<text class="org" x="506" y="156" text-anchor="middle">Rapyuta</text>
+<text class="role" x="506" y="180" text-anchor="middle">Robots, Tokyo</text></g><g class="node" style="animation-delay:0.91s">
+<text class="yr" x="694" y="86" text-anchor="middle">2025</text><circle cx="694" cy="112" r="6" fill="#ffffff" stroke="#5b88bd" stroke-width="2.5"/>
+<text class="org" x="694" y="156" text-anchor="middle">Carnegie Mellon</text>
+<text class="role" x="694" y="180" text-anchor="middle">M.S. AI Systems</text></g><g class="node" style="animation-delay:1.13s">
+<text class="yr" x="882" y="86" text-anchor="middle">2026</text><circle cx="882" cy="112" r="6" fill="#ffffff" stroke="#5b88bd" stroke-width="2.5"/>
+<text class="org" x="882" y="156" text-anchor="middle">ByteDance</text>
+<text class="role" x="882" y="180" text-anchor="middle">Language models</text></g><g class="node" style="animation-delay:1.35s">
+<text class="yr" x="1070" y="86" text-anchor="middle">2026</text><text class="now" x="1070" y="62" text-anchor="middle">NOW</text><circle class="pulse" cx="1070" cy="112" r="9" style="animation-delay:1.95s"/><circle cx="1070" cy="112" r="7" fill="#5b88bd"/>
+<text class="org" x="1070" y="156" text-anchor="middle">Eragon</text>
+<text class="role" x="1070" y="180" text-anchor="middle">Building agents</text></g>
+</svg>

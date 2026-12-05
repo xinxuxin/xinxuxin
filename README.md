@@ -1,0 +1,58 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Xin Xu, AI builder. From models to agents to machines: building AI that does real work in the world." src="assets/banner-light.svg" width="100%">
+</picture>
+
+### Hi, I'm Xin
+
+I build AI end to end: how models learn, how agents act, how machines carry it into the world, and how we come to trust all of it. I've worked across that whole arc, from language models to robots, and co-founded and ran a company as CEO. Today I'm building at **Eragon**.
+
+[Google Scholar](https://scholar.google.com/citations?user=VAVwY2UAAAAJ) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/xinxuxin/)
+
+### What I build
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-llms-dark.svg"><img alt="01 Models, Learn: how intelligence is made" src="assets/area-llms.svg" width="49.6%"></picture>
+<a href="https://github.com/xinxuxin/tracefix"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-agents-dark.svg"><img alt="02 Agents, Act: models that do real work for real people" src="assets/area-agents.svg" width="49.6%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-robotics-dark.svg"><img alt="03 Machines, Embody: intelligence in the physical world" src="assets/area-robotics.svg" width="49.6%"></picture>
+<a href="https://arxiv.org/abs/2609.39037"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-research-dark.svg"><img alt="04 Trust, Verify: knowing when AI is right" src="assets/area-research.svg" width="49.6%"></picture></a>
+</p>
+
+<a href="https://github.com/xinxuxin/keystone-bench">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xinxuxin/xinxuxin/output/keystone-dark.svg"><img alt="Keystone: a clinical decision-evidence benchmark" src="https://raw.githubusercontent.com/xinxuxin/xinxuxin/output/keystone.svg" width="100%"></picture>
+</a>
+
+### Research
+
+<a href="https://scholar.google.com/citations?user=VAVwY2UAAAAJ">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xinxuxin/xinxuxin/output/scholar-dark.svg"><img alt="Google Scholar citations" src="https://raw.githubusercontent.com/xinxuxin/xinxuxin/output/scholar.svg" width="100%"></picture>
+</a>
+
+#### Recent papers
+
+**[Incomparable Minima in Agent Tool Authorization](https://arxiv.org/abs/2610.31914)**<br>
+<sub>TAS 2026 &nbsp;·&nbsp; AAAI Fall Symposium Series &nbsp;·&nbsp; <b>Oral</b></sub>
+
+**[Hard-Gate Candidacy in a Deployed Validator Suite](https://arxiv.org/abs/2609.39037)**<br>
+<sub>NeurIPS 2026 Workshop &nbsp;·&nbsp; JUDGe &nbsp;·&nbsp; <b>Oral</b></sub>
+
+**[Collusion with Competitive Marginals: Price-Level Audits Are Blind by Construction](https://arxiv.org/abs/2607.26385)**<br>
+<sub>Preprint &nbsp;·&nbsp; Trust</sub>
+
+**[Automorphism-Induced Non-Canonicity in Top-k Explanations of Graph Neural Networks](https://arxiv.org/abs/2607.26344)**<br>
+<sub>Preprint &nbsp;·&nbsp; Trust</sub>
+
+**[The Oversight Gap: What LLM Safety Monitors Miss, and Why It Is Not Capability](https://arxiv.org/abs/2609.07162)**<br>
+<sub>Preprint &nbsp;·&nbsp; Trust</sub>
+
+<sub><a href="https://scholar.google.com/citations?user=VAVwY2UAAAAJ">All papers on Google Scholar →</a></sub>
+
+### Path
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/path-dark.svg"><img alt="Path: Waterloo 2020, Q Toys Canada 2023, Rapyuta Robotics 2024, Carnegie Mellon 2025, ByteDance 2026, Eragon 2026 to now" src="assets/path.svg" width="100%"></picture>
+
+### Shipping
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xinxuxin/xinxuxin/output/shipping-dark.svg"><img alt="Shipping over the last 12 months" src="https://raw.githubusercontent.com/xinxuxin/xinxuxin/output/shipping.svg" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xinxuxin/xinxuxin/output/contributions-dark.svg"><img alt="Contributions in the last year" src="https://raw.githubusercontent.com/xinxuxin/xinxuxin/output/contributions.svg" width="100%"></picture>

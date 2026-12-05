@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-label="03 · MACHINES: Embody . Carrying intelligence out of the screen and into robots that move through the physical world.">
+<style>
+.l{font:600 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#5b88bd;letter-spacing:2px}
+.n{font:700 64px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#0b1220;letter-spacing:-2.5px}
+.b{font:400 19px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#4b5563}
+.s{font:500 12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#9ca3af;letter-spacing:1.4px}
+.u{font:500 20px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#4b5563}
+</style>
+<rect x="1" y="1" width="598" height="298" rx="18" fill="#ffffff" stroke="#e5e7eb"/>
+<rect x="40" y="38" width="22" height="3" rx="1.5" fill="#5b88bd"/>
+<text class="l" x="72" y="45">03 · MACHINES</text>
+<text x="38" y="128"><tspan class="n">Embody</tspan><tspan class="u" dx="12"></tspan></text>
+<text class="b" x="40" y="176">Carrying intelligence out of the screen</text><text class="b" x="40" y="203">and into robots that move through</text><text class="b" x="40" y="230">the physical world.</text>
+<text class="s" x="40" y="270">RAPYUTA ROBOTICS · 20× FASTER SIM</text>
+</svg>
