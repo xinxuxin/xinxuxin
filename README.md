@@ -24,12 +24,16 @@ I build AI end to end: how models learn, how agents act, how machines carry it i
 
 ### Open source
 
-Merged into **[Inspect](https://github.com/UKGovernmentBEIS/inspect_ai)**, the UK AI Security Institute's framework for LLM and agent evaluations:
-
-- [#7018](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7018) `fail_on_error=0` no longer marks an eval with no sample errors as failed
-- [#7019](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7019) Human approval panel no longer moves focus to Approve when another request arrives
-- [#7020](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7020) `react` and `basic_agent` no longer fail with `IndexError` when the scorer returns `None`
-- [#7013](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7013) Fix the task-level approval example in the docs
+I contribute to open-source tools for evaluating, training and serving AI:
+[Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) &nbsp;·&nbsp;
+[ControlArena](https://github.com/UKGovernmentBEIS/control-arena) &nbsp;·&nbsp;
+[Terminal-Bench](https://github.com/harbor-framework/terminal-bench) &nbsp;·&nbsp;
+[Harbor](https://github.com/harbor-framework/harbor) &nbsp;·&nbsp;
+[PyRIT](https://github.com/microsoft/PyRIT) &nbsp;·&nbsp;
+[verifiers](https://github.com/PrimeIntellect-ai/verifiers) &nbsp;·&nbsp;
+[verl](https://github.com/verl-project/verl) &nbsp;·&nbsp;
+[SGLang](https://github.com/sgl-project/sglang) &nbsp;·&nbsp;
+[OpenHands](https://github.com/OpenHands/software-agent-sdk)
 
 ### Research
 
