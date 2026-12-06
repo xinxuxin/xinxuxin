@@ -22,6 +22,15 @@ I build AI end to end: how models learn, how agents act, how machines carry it i
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xinxuxin/xinxuxin/output/keystone-dark.svg"><img alt="Keystone: a clinical decision-evidence benchmark" src="https://raw.githubusercontent.com/xinxuxin/xinxuxin/output/keystone.svg" width="100%"></picture>
 </a>
 
+### Open source
+
+Merged into **[Inspect](https://github.com/UKGovernmentBEIS/inspect_ai)**, the UK AI Security Institute's framework for LLM and agent evaluations:
+
+- [#7018](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7018) `fail_on_error=0` no longer marks an eval with no sample errors as failed
+- [#7019](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7019) Human approval panel no longer moves focus to Approve when another request arrives
+- [#7020](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7020) `react` and `basic_agent` no longer fail with `IndexError` when the scorer returns `None`
+- [#7013](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7013) Fix the task-level approval example in the docs
+
 ### Research
 
 <a href="https://scholar.google.com/citations?user=VAVwY2UAAAAJ">
