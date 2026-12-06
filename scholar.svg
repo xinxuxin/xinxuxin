@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Google Scholar: 44 citations, h-index 4, 16 papers">
+<style>
+.e{font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#5b88bd;letter-spacing:1.6px}
+.sn{font:700 56px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#0b1220;letter-spacing:-2px}
+.sl,.ml,.pl{font:500 12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#9ca3af;letter-spacing:1.4px}
+.bv{font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#5b88bd}
+.tt{font:500 14px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#4b5563}
+.bar{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .9s cubic-bezier(.3,0,.2,1) forwards}
+@keyframes grow{to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.bar{animation:none;transform:none}}
+</style>
+<rect x="1" y="1" width="1198" height="298" rx="18" fill="#ffffff" stroke="#e5e7eb"/>
+<text class="e" x="56" y="50">RESEARCH · GOOGLE SCHOLAR</text>
+<text class="sn" x="56" y="150">44</text><text class="sl" x="58" y="176">CITATIONS</text><text class="sn" x="206" y="150">4</text><text class="sl" x="208" y="176">H-INDEX</text><text class="sn" x="356" y="150">16</text><text class="sl" x="358" y="176">PAPERS</text>
+<text class="pl" x="58" y="256">UPDATED 04 DEC 2026</text>
+<text class="pl" x="560" y="50">CITATIONS PER YEAR</text>
+<line x1="550" y1="232.5" x2="708" y2="232.5" stroke="#e5e7eb"/>
+<rect class="bar" x="560" y="224.0" width="58" height="8.0" rx="5" fill="#86acd8" style="animation-delay:0.20s"/><text class="bv" x="589.0" y="214.0" text-anchor="middle">2</text><text class="ml" x="589.0" y="256" text-anchor="middle">2025</text><rect class="bar" x="640" y="92.0" width="58" height="140.0" rx="5" fill="#5b88bd" style="animation-delay:0.32s"/><text class="bv" x="669.0" y="82.0" text-anchor="middle">35</text><text class="ml" x="669.0" y="256" text-anchor="middle">2026</text>
+<text class="pl" x="780" y="50">MOST CITED</text>
+<text class="tt" x="780" y="96">Collusion with competitive marginals: Price-level…</text><rect x="780" y="106" width="320.0" height="6" rx="3" fill="#86acd8"/><text class="bv" x="1140" y="113" text-anchor="end">18</text><text class="tt" x="780" y="150">What can latent world models know? physical parame…</text><rect x="780" y="160" width="160.0" height="6" rx="3" fill="#86acd8"/><text class="bv" x="1140" y="167" text-anchor="end">9</text><text class="tt" x="780" y="204">Automorphism-induced non-canonicity in top-k expla…</text><rect x="780" y="214" width="71.1" height="6" rx="3" fill="#86acd8"/><text class="bv" x="1140" y="221" text-anchor="end">4</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Keystone: a clinical decision-evidence benchmark">
+<style>
+.k{font:700 38px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#0b1220;letter-spacing:-.8px}
+.d{font:400 21px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#4b5563}
+.e{font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#5b88bd;letter-spacing:1.6px}
+.sn{font:700 30px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#0b1220;letter-spacing:-.5px}
+.sl{font:500 12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#9ca3af;letter-spacing:1.4px}
+.ar{font:400 26px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#9ca3af}
+</style>
+<rect x="1" y="1" width="1198" height="248" rx="18" fill="#ffffff" stroke="#e5e7eb"/>
+<g transform="translate(58 58) scale(1.38)"><path d="M38.01 73.39 L8.02 72.55 A52.0 52.0 0 0 0 16.09 46.14 L41.42 62.21 A22.0 22.0 0 0 1 38.01 73.39 Z" fill="#c7c7cc"/><path d="M42.34 60.88 L18.25 43.00 A52.0 52.0 0 0 0 40.02 25.99 L51.55 53.69 A22.0 22.0 0 0 1 42.34 60.88 Z" fill="#c7c7cc"/><path d="M68.45 53.69 L79.98 25.99 A52.0 52.0 0 0 0 101.75 43.00 L77.66 60.88 A22.0 22.0 0 0 1 68.45 53.69 Z" fill="#c7c7cc"/><path d="M78.58 62.21 L103.91 46.14 A52.0 52.0 0 0 0 111.98 72.55 L81.99 73.39 A22.0 22.0 0 0 1 78.58 62.21 Z" fill="#c7c7cc"/><path d="M8.00 74.00 L38.00 74.00 L38.00 100.00 L8.00 100.00 Z" fill="#c7c7cc"/><path d="M82.00 74.00 L112.00 74.00 L112.00 100.00 L82.00 100.00 Z" fill="#c7c7cc"/><path d="M53.06 53.12 L42.01 19.91 A57.0 57.0 0 0 0 77.99 19.91 L66.94 53.12 A22.0 22.0 0 0 1 53.06 53.12 Z" fill="#1d1d1f"/></g>
+<text class="e" x="256" y="62">FEATURED · OPEN-SOURCE BENCHMARK</text>
+<text class="k" x="254" y="108">Keystone</text>
+<text class="d" x="256" y="142">Pull the one fact a clinical answer rests on: does the action move with it?</text>
+<text class="sn" x="256" y="190">7,419</text><text class="sl" x="256" y="215">CONTROLLED VARIANTS</text><text class="sn" x="476" y="190">1,260</text><text class="sl" x="476" y="215">HEALTHBENCH SOURCES</text><text class="sn" x="696" y="190">10</text><text class="sl" x="696" y="215">AI SYSTEMS</text><text class="sn" x="916" y="190">1.1k</text><text class="sl" x="916" y="215">GITHUB STARS</text>
+<text class="ar" x="1136" y="112" text-anchor="end">↗</text>
+</svg>
