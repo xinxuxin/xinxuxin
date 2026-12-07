@@ -24,17 +24,10 @@ I build AI end to end: how models learn, how agents act, how machines carry it i
 
 ### Open source
 
-I contribute to open-source tools for evaluating, training and serving AI:
+I contribute fixes to open-source tools for evaluating and running AI agents:
 [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) &nbsp;·&nbsp;
-[ControlArena](https://github.com/UKGovernmentBEIS/control-arena) &nbsp;·&nbsp;
 [Terminal-Bench](https://github.com/harbor-framework/terminal-bench) &nbsp;·&nbsp;
-[Harbor](https://github.com/harbor-framework/harbor) &nbsp;·&nbsp;
-[PyRIT](https://github.com/microsoft/PyRIT) &nbsp;·&nbsp;
-[verifiers](https://github.com/PrimeIntellect-ai/verifiers) &nbsp;·&nbsp;
-[verl](https://github.com/verl-project/verl) &nbsp;·&nbsp;
-[SGLang](https://github.com/sgl-project/sglang) &nbsp;·&nbsp;
-[OpenHands](https://github.com/OpenHands/software-agent-sdk) &nbsp;·&nbsp;
-[agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox)
+[Kubernetes agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox)
 
 ### Research
 
