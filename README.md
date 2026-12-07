@@ -28,12 +28,11 @@ Continuously contributing to open-source tools for evaluating, training and serv
 
 | | |
 |:--|:--|
-| **Evaluation & benchmarks** | [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) ✓ &nbsp;·&nbsp; [Terminal-Bench](https://github.com/harbor-framework/terminal-bench) ✓ &nbsp;·&nbsp; [Harbor](https://github.com/harbor-framework/harbor) &nbsp;·&nbsp; [ControlArena](https://github.com/UKGovernmentBEIS/control-arena) &nbsp;·&nbsp; [lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) &nbsp;·&nbsp; [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) &nbsp;·&nbsp; [OSWorld](https://github.com/xlang-ai/OSWorld) &nbsp;·&nbsp; [PyRIT](https://github.com/microsoft/PyRIT) |
+| **Evaluation & benchmarks** | [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) &nbsp;·&nbsp; [Terminal-Bench](https://github.com/harbor-framework/terminal-bench) &nbsp;·&nbsp; [Harbor](https://github.com/harbor-framework/harbor) &nbsp;·&nbsp; [ControlArena](https://github.com/UKGovernmentBEIS/control-arena) &nbsp;·&nbsp; [lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) &nbsp;·&nbsp; [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) &nbsp;·&nbsp; [OSWorld](https://github.com/xlang-ai/OSWorld) &nbsp;·&nbsp; [PyRIT](https://github.com/microsoft/PyRIT) |
 | **Training & RL** | [verl](https://github.com/verl-project/verl) &nbsp;·&nbsp; [verifiers](https://github.com/PrimeIntellect-ai/verifiers) &nbsp;·&nbsp; [miles](https://github.com/radixark/miles) &nbsp;·&nbsp; [Unsloth](https://github.com/unslothai/unsloth) |
 | **Inference & serving** | [vLLM](https://github.com/vllm-project/vllm) &nbsp;·&nbsp; [SGLang](https://github.com/sgl-project/sglang) &nbsp;·&nbsp; [llama.cpp](https://github.com/ggml-org/llama.cpp) |
-| **Agents & infrastructure** | [Kubernetes](https://github.com/kubernetes/kubernetes) &nbsp;·&nbsp; [agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) ✓ &nbsp;·&nbsp; [OpenHands](https://github.com/OpenHands/software-agent-sdk) &nbsp;·&nbsp; [OpenClaw](https://github.com/openclaw/openclaw) &nbsp;·&nbsp; [Dify](https://github.com/langgenius/dify) &nbsp;·&nbsp; [claude-mem](https://github.com/thedotmack/claude-mem) |
+| **Agents & infrastructure** | [Kubernetes](https://github.com/kubernetes/kubernetes) &nbsp;·&nbsp; [agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) &nbsp;·&nbsp; [OpenHands](https://github.com/OpenHands/software-agent-sdk) &nbsp;·&nbsp; [OpenClaw](https://github.com/openclaw/openclaw) &nbsp;·&nbsp; [Dify](https://github.com/langgenius/dify) &nbsp;·&nbsp; [claude-mem](https://github.com/thedotmack/claude-mem) |
 
-<sub>✓ merged &nbsp;·&nbsp; the rest are in review</sub>
 
 ### Research
 
