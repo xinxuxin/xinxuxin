@@ -24,7 +24,7 @@ I build AI end to end: how models learn, how agents act, how machines carry it i
 
 ### Open source
 
-I contribute fixes to open-source tools for evaluating, training and serving AI.
+Continuously contributing to open-source tools for evaluating, training and serving AI.
 
 | | |
 |:--|:--|
