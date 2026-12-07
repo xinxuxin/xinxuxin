@@ -33,7 +33,8 @@ I contribute to open-source tools for evaluating, training and serving AI:
 [verifiers](https://github.com/PrimeIntellect-ai/verifiers) &nbsp;·&nbsp;
 [verl](https://github.com/verl-project/verl) &nbsp;·&nbsp;
 [SGLang](https://github.com/sgl-project/sglang) &nbsp;·&nbsp;
-[OpenHands](https://github.com/OpenHands/software-agent-sdk)
+[OpenHands](https://github.com/OpenHands/software-agent-sdk) &nbsp;·&nbsp;
+[agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox)
 
 ### Research
 
