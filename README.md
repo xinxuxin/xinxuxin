@@ -44,19 +44,28 @@ I contribute to open-source tools for evaluating, training and serving AI:
 
 #### Recent papers
 
+**[Which Loans, Not How Many: Exactly Level-Invariant, Anytime-Valid Monitoring of Deployed Risk Models](https://arxiv.org/abs/2611.28342)**<br>
+<sub>ICAIF 2026 &nbsp;·&nbsp; ACM International Conference on AI in Finance</sub>
+
 **[Incomparable Minima in Agent Tool Authorization](https://arxiv.org/abs/2610.31914)**<br>
 <sub>TAS 2026 &nbsp;·&nbsp; AAAI Fall Symposium Series &nbsp;·&nbsp; <b>Oral</b></sub>
 
 **[Hard-Gate Candidacy in a Deployed Validator Suite](https://arxiv.org/abs/2609.39037)**<br>
 <sub>NeurIPS 2026 Workshop &nbsp;·&nbsp; JUDGe &nbsp;·&nbsp; <b>Oral</b></sub>
 
-**[Collusion with Competitive Marginals: Price-Level Audits Are Blind by Construction](https://arxiv.org/abs/2607.26385)**<br>
+**[Discriminating Fixture Coverage in Agent-Infrastructure Verification Suites](https://arxiv.org/abs/2610.02928)**<br>
+<sub>NeurIPS 2026 Workshop &nbsp;·&nbsp; Who Verifies the Agents?</sub>
+
+**[Reasoning Shortcuts and Value Symmetries: What Symmetry Permits, Architecture Realizes, and Optimization Selects](https://arxiv.org/abs/2608.10420)**<br>
+<sub>Preprint &nbsp;·&nbsp; Models</sub>
+
+**[The Oversight Gap: What LLM Safety Monitors Miss, and Why It Is Not Capability](https://arxiv.org/abs/2609.07162)**<br>
 <sub>Preprint &nbsp;·&nbsp; Trust</sub>
 
 **[Automorphism-Induced Non-Canonicity in Top-k Explanations of Graph Neural Networks](https://arxiv.org/abs/2607.26344)**<br>
 <sub>Preprint &nbsp;·&nbsp; Trust</sub>
 
-**[The Oversight Gap: What LLM Safety Monitors Miss, and Why It Is Not Capability](https://arxiv.org/abs/2609.07162)**<br>
+**[Collusion with Competitive Marginals: Price-Level Audits Are Blind by Construction](https://arxiv.org/abs/2607.26385)**<br>
 <sub>Preprint &nbsp;·&nbsp; Trust</sub>
 
 <sub><a href="https://scholar.google.com/citations?user=VAVwY2UAAAAJ">All papers on Google Scholar →</a></sub>

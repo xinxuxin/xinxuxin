@@ -1,25 +1,25 @@
 {
- "citations": 44,
- "h_index": 4,
- "i10_index": 1,
+ "citations": 121,
+ "h_index": 6,
+ "i10_index": 2,
  "by_year": {
   "2025": 2,
-  "2026": 35
+  "2026": 119
  },
  "papers": 16,
  "top": [
   {
-   "title": "Collusion with competitive marginals: Price-level audits are blind by construction",
-   "citations": 18
+   "title": "Reasoning shortcuts and value symmetries: What symmetry permits, architecture realizes, and optimization selects",
+   "citations": 49
   },
   {
    "title": "What can latent world models know? physical parameter identifiability in multimodal predictive representations",
-   "citations": 9
+   "citations": 11
   },
   {
-   "title": "Automorphism-induced non-canonicity in top-k explanations of graph neural networks",
-   "citations": 4
+   "title": "The oversight gap: What LLM safety monitors miss, and why it is not capability",
+   "citations": 8
   }
  ],
- "fetched": "2026-12-04"
+ "fetched": "2026-12-06"
 }
