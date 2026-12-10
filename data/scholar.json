@@ -1,25 +1,25 @@
 {
- "citations": 121,
- "h_index": 6,
- "i10_index": 2,
+ "citations": 201,
+ "h_index": 8,
+ "i10_index": 7,
  "by_year": {
   "2025": 2,
-  "2026": 119
+  "2026": 199
  },
  "papers": 16,
  "top": [
   {
    "title": "Reasoning shortcuts and value symmetries: What symmetry permits, architecture realizes, and optimization selects",
-   "citations": 49
+   "citations": 85
   },
   {
-   "title": "What can latent world models know? physical parameter identifiability in multimodal predictive representations",
-   "citations": 11
+   "title": "Enhancing optimization through innovation: The multi-strategy improved black widow optimization algorithm (MSBWOA)",
+   "citations": 13
   },
   {
    "title": "The oversight gap: What LLM safety monitors miss, and why it is not capability",
-   "citations": 8
+   "citations": 12
   }
  ],
- "fetched": "2026-12-06"
+ "fetched": "2026-12-10"
 }
