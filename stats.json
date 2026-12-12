@@ -1,0 +1,331 @@
+{
+ "scholar": {
+  "citations": 218,
+  "h_index": 9,
+  "i10_index": 8,
+  "by_year": {
+   "2025": 2,
+   "2026": 216
+  },
+  "papers": 16,
+  "top": [
+   {
+    "title": "Reasoning shortcuts and value symmetries: What symmetry permits, architecture realizes, and optimization selects",
+    "citations": 93
+   },
+   {
+    "title": "Enhancing optimization through innovation: The multi-strategy improved black widow optimization algorithm (MSBWOA)",
+    "citations": 14
+   },
+   {
+    "title": "The oversight gap: What LLM safety monitors miss, and why it is not capability",
+    "citations": 13
+   }
+  ],
+  "fetched": "2026-12-11"
+ },
+ "keystone_stars": "1.1k",
+ "contributions": "23,546",
+ "open_source": [
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(mindcube): send the images to chat models when the prompt has no `<image>` marker",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1838",
+   "merged": "2026-12-12T07:57:30Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(vstar_bench): filter the category subtasks with process_docs instead of a load_dataset kwarg",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1840",
+   "merged": "2026-12-12T07:20:34Z"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Keep BidiSwapConverter from moving a space to the end of a line",
+   "url": "https://github.com/microsoft/PyRIT/pull/4975",
+   "merged": "2026-12-11T19:13:54Z"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Remove the pig_latin technique from the Encoding scenario",
+   "url": "https://github.com/microsoft/PyRIT/pull/5022",
+   "merged": "2026-12-11T16:09:20Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(ifeval): run on a normal install (declare langdetect/immutabledict, fetch punkt_tab)",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1816",
+   "merged": "2026-12-11T13:29:19Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(nextqa): score open-ended answers on current NLTK and pywsd",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1814",
+   "merged": "2026-12-11T13:29:10Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(mme_cot): score yes verdicts and give the judge the question, options and answer",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1800",
+   "merged": "2026-12-11T13:28:38Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(perceptiontest): make val mcppl report accuracy and score incomplete option losses as wrong",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1798",
+   "merged": "2026-12-11T13:28:27Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(llava_onevision): read per-request metadata in loglikelihood",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1796",
+   "merged": "2026-12-11T13:28:18Z"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Score a function-only reply as undetermined in TokenAmplificationScorer",
+   "url": "https://github.com/microsoft/PyRIT/pull/4995",
+   "merged": "2026-12-10T22:45:32Z"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Keep UnicodeConfusableConverter from replacing a letter with a combining mark",
+   "url": "https://github.com/microsoft/PyRIT/pull/4994",
+   "merged": "2026-12-10T22:43:46Z"
+  },
+  {
+   "repo": "xlang-ai/OSWorld",
+   "title": "fix(writer): fail e246f6d8 when the italics are removed",
+   "url": "https://github.com/xlang-ai/OSWorld/pull/749",
+   "merged": "2026-12-10T20:40:31Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(cursor): keep recalled memories out of observation capture",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6983",
+   "merged": "2026-12-10T18:18:07Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(search): find newly saved Cursor prompts by meaning",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6980",
+   "merged": "2026-12-10T17:31:31Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(context): show saved summaries at SessionStart when a project has no observations",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6984",
+   "merged": "2026-12-10T17:27:26Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(viewer): show sessions from merged projects",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6982",
+   "merged": "2026-12-10T17:26:45Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(export): honor observation type selectors in memory archives",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6985",
+   "merged": "2026-12-10T17:19:29Z"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Read keyword arguments from smolagents bound-call tool spans",
+   "url": "https://github.com/microsoft/PyRIT/pull/4964",
+   "merged": "2026-12-10T17:19:40Z"
+  },
+  {
+   "repo": "xlang-ai/OSWorld",
+   "title": "fix(writer): compare subscripts by character in 0b17a146",
+   "url": "https://github.com/xlang-ai/OSWorld/pull/745",
+   "merged": "2026-12-10T16:34:01Z"
+  },
+  {
+   "repo": "xlang-ai/OSWorld",
+   "title": "fix(writer): require 10-point text in 98e8e339",
+   "url": "https://github.com/xlang-ai/OSWorld/pull/746",
+   "merged": "2026-12-10T16:34:01Z"
+  },
+  {
+   "repo": "xlang-ai/OSWorld",
+   "title": "fix(slides): honor examine_run_count in compare_pptx_files again",
+   "url": "https://github.com/xlang-ai/OSWorld/pull/744",
+   "merged": "2026-12-10T16:02:51Z"
+  },
+  {
+   "repo": "xlang-ai/OSWorld",
+   "title": "fix(metrics): honor strip_whitespace in compare_docx_files",
+   "url": "https://github.com/xlang-ai/OSWorld/pull/740",
+   "merged": "2026-12-10T15:34:00Z"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "CLI: list models trained with the shipped example configs",
+   "url": "https://github.com/unslothai/unsloth/pull/22398",
+   "merged": "2026-12-10T08:27:28Z"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: recognize a text corpus that has a blank document",
+   "url": "https://github.com/unslothai/unsloth/pull/22401",
+   "merged": "2026-12-10T08:13:36Z"
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "title": "fix(parser): only read an XML encoding declaration at the start of a document",
+   "url": "https://github.com/infiniflow/ragflow/pull/23322",
+   "merged": "2026-12-10T06:35:42Z"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: show the saved loss for MLX Stop and Save checkpoints",
+   "url": "https://github.com/unslothai/unsloth/pull/22436",
+   "merged": "2026-12-10T06:34:06Z"
+  },
+  {
+   "repo": "kubernetes-sigs/agent-sandbox",
+   "title": "fix(go-sdk): keep a handle whose port-forward died tracked for DeleteAll",
+   "url": "https://github.com/kubernetes-sigs/agent-sandbox/pull/2575",
+   "merged": "2026-12-09T19:07:23Z"
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "title": "fix(metafilter): decode JSON escapes in string-form \"in\" lists",
+   "url": "https://github.com/infiniflow/ragflow/pull/23323",
+   "merged": "2026-12-10T06:12:09Z"
+  },
+  {
+   "repo": "UKGovernmentBEIS/inspect_ai",
+   "title": "fix: vllm evals no longer fail every sample with AttributeError '_client_requests'",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/pull/7280",
+   "merged": "2026-12-10T01:22:36Z"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Keep the label column of every CBT-Bench config",
+   "url": "https://github.com/microsoft/PyRIT/pull/4937",
+   "merged": "2026-12-09T22:12:38Z"
+  },
+  {
+   "repo": "Mintplex-Labs/anything-llm",
+   "title": "fix: preserve heading case in HTML-only mbox emails",
+   "url": "https://github.com/Mintplex-Labs/anything-llm/pull/7564",
+   "merged": "2026-12-09T22:02:18Z"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Detect chmod 777 with options in ShellCommandOutputScorer",
+   "url": "https://github.com/microsoft/PyRIT/pull/4934",
+   "merged": "2026-12-09T20:57:39Z"
+  },
+  {
+   "repo": "Mintplex-Labs/anything-llm",
+   "title": "fix: keep heading case in uploaded EPUB text",
+   "url": "https://github.com/Mintplex-Labs/anything-llm/pull/7559",
+   "merged": "2026-12-09T20:25:02Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix: use the data directory set in settings.json in four more tools",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6942",
+   "merged": "2026-12-09T17:22:50Z"
+  },
+  {
+   "repo": "UKGovernmentBEIS/inspect_ai",
+   "title": "fix: --run-config now applies -S solver args and keeps the file's epochs reducer with --epochs",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/pull/7234",
+   "merged": "2026-12-09T19:48:08Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(opencode): keep expanded file contents out of saved v1 prompts",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6979",
+   "merged": "2026-12-09T19:37:27Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(context): count only timeline entries in the Claude Code banner",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6978",
+   "merged": "2026-12-09T19:34:56Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(viewer): show prompts from merged projects",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6977",
+   "merged": "2026-12-09T19:33:41Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(sync): upload observations with legacy fact and concept values",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6976",
+   "merged": "2026-12-09T19:32:52Z"
+  },
+  {
+   "repo": "Mintplex-Labs/anything-llm",
+   "title": "fix: preserve workspace members' date added",
+   "url": "https://github.com/Mintplex-Labs/anything-llm/pull/7552",
+   "merged": "2026-12-09T18:54:27Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(db): preserve observation IDs across the v79 rebuild",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6975",
+   "merged": "2026-12-09T18:51:08Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(prompt-import): keep imported worktree prompts in their project",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6941",
+   "merged": "2026-12-09T17:26:34Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(cli): make observer gaps reject the arguments its HTTP route rejects",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6939",
+   "merged": "2026-12-09T17:25:55Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(search): return one page of prompts when paging relevance search with an offset",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6937",
+   "merged": "2026-12-09T17:25:07Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(capture): retain tool uses on session-memory source files",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6938",
+   "merged": "2026-12-09T17:23:32Z"
+  },
+  {
+   "repo": "Mintplex-Labs/anything-llm",
+   "title": "fix: count reasoning tokens in the streamed tokens per second",
+   "url": "https://github.com/Mintplex-Labs/anything-llm/pull/7539",
+   "merged": "2026-12-09T17:03:08Z"
+  },
+  {
+   "repo": "Mintplex-Labs/anything-llm",
+   "title": "fix: open exported chat CSVs in Excel without garbled characters",
+   "url": "https://github.com/Mintplex-Labs/anything-llm/pull/7531",
+   "merged": "2026-12-09T16:16:16Z"
+  },
+  {
+   "repo": "Mintplex-Labs/anything-llm",
+   "title": "fix: keep manual line breaks when reading uploaded Word documents",
+   "url": "https://github.com/Mintplex-Labs/anything-llm/pull/7529",
+   "merged": "2026-12-09T16:09:29Z"
+  },
+  {
+   "repo": "harbor-framework/terminal-bench",
+   "title": "fix(ci): show the exact /validate reward when it isn't a whole number",
+   "url": "https://github.com/harbor-framework/terminal-bench/pull/2969",
+   "merged": "2026-12-09T15:49:59Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(utils): report lmms-eval's own commit, not the enclosing project's, in cache keys and results",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1812",
+   "merged": "2026-12-09T14:58:00Z"
+  }
+ ]
+}
