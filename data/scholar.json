@@ -1,25 +1,25 @@
 {
- "citations": 201,
- "h_index": 8,
- "i10_index": 7,
+ "citations": 218,
+ "h_index": 9,
+ "i10_index": 8,
  "by_year": {
   "2025": 2,
-  "2026": 199
+  "2026": 216
  },
  "papers": 16,
  "top": [
   {
    "title": "Reasoning shortcuts and value symmetries: What symmetry permits, architecture realizes, and optimization selects",
-   "citations": 85
+   "citations": 93
   },
   {
    "title": "Enhancing optimization through innovation: The multi-strategy improved black widow optimization algorithm (MSBWOA)",
-   "citations": 13
+   "citations": 14
   },
   {
    "title": "The oversight gap: What LLM safety monitors miss, and why it is not capability",
-   "citations": 12
+   "citations": 13
   }
  ],
- "fetched": "2026-12-10"
+ "fetched": "2026-12-11"
 }
