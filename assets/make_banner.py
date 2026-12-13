@@ -44,10 +44,11 @@ def paint(frames, final):
         f'<set attributeName="fill" to="{final}" begin="{T}s" fill="freeze"/><set attributeName="stroke" to="{final}" begin="{T}s" fill="freeze"/>'
 
 
-def actor(inner, pivot, move=None, scale=None, skew=None, fade=None, colors=None):
+def actor(inner, pivot, move=None, scale=None, skew=None, fade=None, colors=None, rotate=None):
     px, py = pivot
     a = (kf("opacity", fade) if fade else "") + (kf("translate", move) if move else "") + (colors or "")
-    b = (kf("scale", scale) if scale else "") + (kf("skewX", skew, additive=True) if skew else "")
+    b = (kf("scale", scale) if scale else "") + (kf("skewX", skew, additive=True) if skew else "") + \
+        (kf("rotate", rotate, additive=True) if rotate else "")
     return (f'<g>{a}<g transform="translate({px:.2f} {py:.2f})"><g>{b}'
             f'<g transform="translate({-px:.2f} {-py:.2f})">{inner}</g></g></g></g>')
 
@@ -56,6 +57,7 @@ def name_svg(c):
     """Xu arrives; the X inside it lights up and lifts out; Xu steps aside; "in" rises
     between them so the line reads "X in Xu"; then the gaps close into "Xin Xu"."""
     B, X0, TR = 146, 62, -1.2
+    CAP = 58  # cap height of the name glyphs
     base, mute = c["name"], c["mono"]
     acc = base  # both X's keep the name colour; only "in" fades from grey
     X, I, N, U, SP = (GLY[ch] for ch in ["X", "i", "n", "u", " "])
@@ -72,7 +74,16 @@ def name_svg(c):
 
     x2 = f'<g fill="{base}" stroke="{base}">' + paint(
         [(0, base, "lin"), (.85, base, "io"), (1.15, acc, "lin"), (1.4, acc, "io"), (1.95, base, "lin")], "url(#sheen)") + \
-        glyph(X["d"], xX2) + "</g>"
+        actor(actor(glyph(X["d"], xX2), (xX2 + X["adv"] / 2, B - CAP / 2),
+            # the X inside Xu shivers, a little harder each beat, then settles
+            rotate=[(0, 0, "lin"), (.82, 0, "io"), (.88, -4, "io"), (.94, 5, "io"), (1.0, -6.5, "io"), (1.06, 7, "io"),
+                    (1.12, -7, "io"), (1.18, 5.5, "io"), (1.24, -3, "io"), (1.3, 0, "lin")],
+            move=[(0, "0 0", "lin"), (.82, "0 0", "io"), (.88, "1 0", "io"), (.94, "-1.2 0", "io"), (1.0, "1.5 0", "io"),
+                  (1.06, "-1.6 0", "io"), (1.12, "1.6 0", "io"), (1.18, "-1.2 0", "io"), (1.24, ".6 0", "io"), (1.3, "0 0", "lin")]),
+            (xX2 + X["adv"] / 2, B),
+            # it gathers (squash on the baseline) and recoils as the copy leaves it
+            scale=[(0, "1 1", "lin"), (1.28, "1 1", "in"), (1.4, "1.07 .9", "out"), (1.5, ".97 1.04", "io"), (1.62, "1 1", "lin")]) + \
+        "</g>"
     xu_actor = actor(x2 + glyph(U["d"], xu), (xX2 + (X["adv"] + U["adv"]) / 2, B),
         fade=[(0, 0, "out"), (.6, 1, "lin")],
         move=[(0, f"{start:.2f} 16", "out"), (.7, f"{start:.2f} 0", "lin"), (1.5, f"{start:.2f} 0", "io"),
@@ -89,7 +100,13 @@ def name_svg(c):
         move=[(0, "0 0", "lin"), (1.4, "0 0", "out"), (1.85, "0 -34", "io"), (2.05, "0 -30", "io"), (2.2, "0 -32", "in"), (2.62, "0 0", "out"), (2.74, "0 -5", "in"), (2.85, "0 0", "lin")],
         scale=[(0, "1 1", "lin"), (1.4, ".95 1.07", "out"), (1.85, "1 1", "lin"), (2.2, "1 1", "in"),
                (2.58, ".97 1.04", "lin"), (2.64, "1.08 .92", "out"), (2.76, ".98 1.02", "io"), (2.9, "1 1", "lin"),
-               (M + .5, "1 1", "out"), (M + .6, "1.02 .97", "out"), (M + .85, "1 1", "lin")])
+               (M + .5, "1 1", "out"), (M + .6, "1.02 .97", "out"), (M + .85, "1 1", "lin")],
+        rotate=[(0, 0, "lin"), (1.4, 0, "out"), (1.62, -7, "io"), (1.86, 2.5, "io"), (2.05, 0, "lin")])
+
+    # a faint ring where the X lets go
+    ring = (f'<circle cx="{X0 + X["adv"] / 2:.2f}" cy="{B - CAP / 2:.2f}" r="8" fill="none" stroke="{c["acc"]}" stroke-width="1.4" opacity="0">'
+            f'<animate attributeName="r" values="8;38" dur=".55s" begin="1.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.7 0.3 1"/>'
+            f'<animate attributeName="opacity" values=".45;0" dur=".55s" begin="1.4s" fill="freeze"/></circle>')
 
     dot = actor(glyph(I["dot"], xi), (xi + (db[0] + db[2]) / 2, B + db[3]),
         fade=[(0, 0, "lin"), (3.05, 0, "lin"), (3.07, 1, "lin")],
@@ -106,7 +123,7 @@ def name_svg(c):
                (M + .5, "1 1", "out"), (M + .6, "1.02 .97", "out"), (M + .85, "1 1", "lin")])
 
     return (f'<g stroke-width="2.2" stroke-linejoin="round" fill="url(#sheen)" stroke="url(#sheen)">'
-            f'{x1}{inn}<g fill="{base}" stroke="{base}">{paint([(0, base, "lin")], "url(#sheen)")}{xu_actor}</g></g>')
+            f'{ring}{x1}{inn}<g fill="{base}" stroke="{base}">{paint([(0, base, "lin")], "url(#sheen)")}{xu_actor}</g></g>')
 
 SANS = 'ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif'
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
