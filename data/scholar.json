@@ -1,12 +1,12 @@
 {
- "citations": 218,
+ "citations": 436,
  "h_index": 9,
- "i10_index": 8,
+ "i10_index": 9,
  "by_year": {
-  "2025": 2,
-  "2026": 216
+  "2025": 111,
+  "2026": 308
  },
- "papers": 16,
+ "papers": 17,
  "top": [
   {
    "title": "Reasoning shortcuts and value symmetries: What symmetry permits, architecture realizes, and optimization selects",
@@ -19,16 +19,6 @@
   {
    "title": "The oversight gap: What LLM safety monitors miss, and why it is not capability",
    "citations": 13
-  }
- ],
- "excluded": [
-  {
-   "title": "A survey of mamba",
-   "citations": 218,
-   "by_year": {
-    "2025": 109,
-    "2026": 92
-   }
   }
  ],
  "fetched": "2026-12-14"

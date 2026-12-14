@@ -231,63 +231,34 @@ def shipping_svg(counts, total, c):
 """
 
 
-# Papers on the Scholar profile that the card leaves out (titles, case-insensitive). The card
-# takes their citations out of every number it shows. Scholar only gives a paper's per-year
-# counts on its own page, which often asks CI for verification; when it does, the stored split
-# is used and any citations added since are counted in the current year.
-EXCLUDE = {"a survey of mamba"}
-UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"}
-
-
-def paper_years(link):
-    html = get("https://scholar.google.com" + link.replace("&amp;", "&"), UA)
-    bars = re.findall(r'as_ylo=(\d{4})[^>]*>\s*<span class="gsc_oci_g_al">(\d+)<', html)
-    if not bars:
-        raise ValueError("no per-year counts")
-    return {y: int(v) for y, v in bars}
+# Papers on the Scholar profile left out of the card's paper list (titles, case-insensitive).
+# The card's numbers stay exactly as Scholar reports them.
+HIDE = {"a survey of mamba"}
 
 
 def scholar():
     path = os.path.join(os.path.dirname(__file__), "..", "data", "scholar.json")
     data = json.load(open(path))
     try:
-        html = get("https://scholar.google.com/citations?user=VAVwY2UAAAAJ&hl=en", UA)
+        html = get("https://scholar.google.com/citations?user=VAVwY2UAAAAJ&hl=en",
+                   {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"})
         std = [int(x) for x in re.findall(r'<td class="gsc_rsb_std">(\d+)</td>', html)]
         years = re.findall(r'class="gsc_g_t"[^>]*>(\d{4})<', html)
         vals = [int(v) for v in re.findall(r'class="gsc_g_al">(\d+)<', html)]
         rows = re.findall(r'<tr class="gsc_a_tr">(.*?)</tr>', html, re.S)
         if len(std) >= 5 and years and rows:
-            papers, total, by_year, excluded = [], std[0], dict(zip(years, vals)), []
+            papers = []
             for r in rows:
-                a = re.search(r'<a href="([^"]*)" class="gsc_a_at"[^>]*>(.*?)</a>', r)
-                t = re.sub(r"<.*?>", "", a.group(2))
+                t = re.sub(r"<.*?>", "", re.search(r'class="gsc_a_at"[^>]*>(.*?)</a>', r).group(1))
                 cc = re.search(r'class="gsc_a_ac[^"]*"[^>]*>(\d*)<', r)
-                n = int(cc.group(1) or 0) if cc else 0
-                if t.strip().lower() not in EXCLUDE:
-                    papers.append({"title": t, "citations": n})
-                    continue
-                total -= n
-                stored = next((e for e in data.get("excluded", []) if e["title"].lower() == t.strip().lower()), None)
-                try:
-                    split = paper_years(a.group(1))
-                except Exception as e:
-                    if not stored:
-                        raise
-                    print("scholar: stored per-year split for", t, e)
-                    split = dict(stored["by_year"])
-                    now = str(dt.date.today().year)
-                    split[now] = split.get(now, 0) + n - stored["citations"]
-                for y, v in split.items():
-                    if y in by_year:
-                        by_year[y] -= v
-                excluded.append({"title": t, "citations": n, "by_year": split})
-            cites = sorted((p["citations"] for p in papers), reverse=True)
-            data = {"citations": total, "h_index": sum(1 for i, v in enumerate(cites) if v >= i + 1),
-                    "i10_index": sum(1 for v in cites if v >= 10), "by_year": by_year,
-                    "papers": len(papers), "top": sorted(papers, key=lambda p: -p["citations"])[:3],
-                    "excluded": excluded, "fetched": dt.date.today().isoformat()}
+                papers.append({"title": t, "citations": int(cc.group(1) or 0) if cc else 0})
+            shown = [p for p in papers if p["title"].strip().lower() not in HIDE]
+            data = {"citations": std[0], "h_index": std[2], "i10_index": std[4], "by_year": dict(zip(years, vals)),
+                    "papers": len(papers), "top": sorted(shown, key=lambda p: -p["citations"])[:3],
+                    "fetched": dt.date.today().isoformat()}
     except Exception as e:  # Scholar often refuses CI runners; keep the stored numbers
         print("scholar: using stored data:", e)
+    data["top"] = [p for p in data["top"] if p["title"].strip().lower() not in HIDE]
     return data
 
 
