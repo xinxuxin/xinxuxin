@@ -169,7 +169,17 @@ def keystone_svg(star, c):
 '''
 
 
-def shipping_svg(counts, total, c):
+def lines_shipped():
+    """Saved estimate from scripts/count_lines.py (run locally: it needs private repos)."""
+    path = os.path.join(os.path.dirname(__file__), "..", "data", "lines.json")
+    try:
+        n = json.load(open(path))["lines_added"]
+    except (OSError, KeyError, ValueError):
+        return None
+    return f"~{n / 1e6:.1f}M" if n >= 1e6 else f"~{round(n / 1e3)}k"
+
+
+def shipping_svg(counts, total, c, lines=None):
     W, H = 1200, 300
     days = sorted(counts)
     active = sum(1 for d in days if counts[d] > 0)
@@ -202,7 +212,10 @@ def shipping_svg(counts, total, c):
                     f'<text class="ml" x="{x + (bw - 12) / 2:.1f}" y="{BASE + 24}" text-anchor="middle">{dt.date(yy, mm, 1).strftime("%b").upper()}</text>')
         bars.append(f'<text class="bv" x="{x + (bw - 12) / 2:.1f}" y="{BASE - h - 9:.1f}" text-anchor="middle">{compact(v)}</text>')
     stats = [(f"{best}", "DAY LONGEST STREAK"), (f"{busiest:,}", "BUSIEST DAY"), (total, "CONTRIBUTIONS")]
-    stat_svg = "".join(f'<text class="sn" x="300" y="{118 + i * 62}">{v}</text><text class="sl" x="300" y="{139 + i * 62}">{k}</text>'
+    if lines:
+        stats.append((lines, "LINES MERGED · EST."))
+    top_y, step = (118, 62) if len(stats) == 3 else (94, 55)
+    stat_svg = "".join(f'<text class="sn" x="300" y="{top_y + i * step}">{v}</text><text class="sl" x="300" y="{top_y + 21 + i * step}">{k}</text>'
                        for i, (v, k) in enumerate(stats))
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Active on {pct}% of days in the last year; longest streak {best} days; {total} contributions">
 <style>
@@ -321,15 +334,16 @@ def main():
     days, total, counts = calendar()
     star = stars()
     sch = scholar()
+    lines = lines_shipped()
     for name, c in THEMES.items():
         suffix = "" if name == "light" else "-dark"
         open(f"{OUT}/contributions{suffix}.svg", "w").write(grid_svg(days, total, c))
         open(f"{OUT}/keystone{suffix}.svg", "w").write(keystone_svg(star, c))
-        open(f"{OUT}/shipping{suffix}.svg", "w").write(shipping_svg(counts, total, c))
+        open(f"{OUT}/shipping{suffix}.svg", "w").write(shipping_svg(counts, total, c, lines))
         open(f"{OUT}/scholar{suffix}.svg", "w").write(scholar_svg(sch, c))
     # plain numbers for the personal site, which reads them at build time
     oss = merged_elsewhere()
-    json.dump({"scholar": sch, "keystone_stars": star, "contributions": total, "open_source": oss},
+    json.dump({"scholar": sch, "keystone_stars": star, "contributions": total, "lines_merged": lines, "open_source": oss},
               open(f"{OUT}/stats.json", "w"), indent=1)
     print(f"{len(days)} days, {total} contributions, {sum(counts.values()):,} counted, keystone {star} stars, scholar {sch['citations']} ({sch['fetched']})")
 
