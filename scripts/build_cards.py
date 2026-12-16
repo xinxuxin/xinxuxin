@@ -215,7 +215,7 @@ def shipping_svg(counts, total, c, lines=None):
     if lines:
         stats.append((lines, "LINES MERGED · EST."))
     top_y, step = (118, 62) if len(stats) == 3 else (94, 55)
-    stat_svg = "".join(f'<text class="sn" x="300" y="{top_y + i * step}">{v}</text><text class="sl" x="300" y="{top_y + 21 + i * step}">{k}</text>'
+    stat_svg = "".join(f'<text class="{"sn wide" if k.startswith("LINES") else "sn"}" x="300" y="{top_y + i * step}">{v}</text><text class="sl" x="300" y="{top_y + 21 + i * step}">{k}</text>'
                        for i, (v, k) in enumerate(stats))
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Active on {pct}% of days in the last year; longest streak {best} days; {total} contributions">
 <style>
@@ -223,6 +223,7 @@ def shipping_svg(counts, total, c, lines=None):
 .pc{{font:700 42px {SANS};fill:{c["text"]};letter-spacing:-1.5px}}
 .pl,.sl,.ml{{font:500 12.5px {MONO};fill:{c["mono"]};letter-spacing:1.4px}}
 .sn{{font:700 30px {SANS};fill:{c["text"]};letter-spacing:-.8px}}
+.sn.wide{{letter-spacing:1.5px}}
 .bv{{font:600 12px {MONO};fill:{c["acc"]}}}
 .ring{{fill:none;stroke:{c["acc"]};stroke-width:14;stroke-linecap:round;stroke-dasharray:{circ:.1f};stroke-dashoffset:{circ:.1f};animation:ring 1.6s cubic-bezier(.6,0,.2,1) .2s forwards}}
 .bar{{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .8s cubic-bezier(.3,0,.2,1) forwards}}
