@@ -1,0 +1,332 @@
+{
+ "scholar": {
+  "citations": 446,
+  "h_index": 9,
+  "i10_index": 9,
+  "by_year": {
+   "2025": 110,
+   "2026": 319
+  },
+  "papers": 18,
+  "top": [
+   {
+    "title": "Reasoning shortcuts and value symmetries: What symmetry permits, architecture realizes, and optimization selects",
+    "citations": 96
+   },
+   {
+    "title": "Enhancing optimization through innovation: The multi-strategy improved black widow optimization algorithm (MSBWOA)",
+    "citations": 14
+   },
+   {
+    "title": "The oversight gap: What LLM safety monitors miss, and why it is not capability",
+    "citations": 13
+   }
+  ],
+  "fetched": "2026-12-19"
+ },
+ "keystone_stars": "1.1k",
+ "contributions": "27,565",
+ "lines_merged": "~4.1M",
+ "open_source": [
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(branch-scope): show kept branches whose changes already landed",
+   "url": "https://github.com/thedotmack/claude-mem/pull/7410",
+   "merged": "2026-12-18T12:45:13Z"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Fix CPU startup without Triton in unsloth-cli.py",
+   "url": "https://github.com/unslothai/unsloth/pull/24396",
+   "merged": "2026-12-19T01:13:38Z"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Store the XPIATestWorkflow processing reply once",
+   "url": "https://github.com/microsoft/PyRIT/pull/5187",
+   "merged": "2026-12-18T22:26:52Z"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Ignore the opening quote of literal values in SQLInjectionOutputScorer",
+   "url": "https://github.com/microsoft/PyRIT/pull/4940",
+   "merged": "2026-12-18T20:37:59Z"
+  },
+  {
+   "repo": "kubernetes-sigs/agent-sandbox",
+   "title": "docs(helm): avoid creating the release namespace twice",
+   "url": "https://github.com/kubernetes-sigs/agent-sandbox/pull/2682",
+   "merged": "2026-12-18T19:33:53Z"
+  },
+  {
+   "repo": "SWE-agent/mini-swe-agent",
+   "title": "fix(config): use text-based model classes in the text-action presets",
+   "url": "https://github.com/SWE-agent/mini-swe-agent/pull/1108",
+   "merged": "2026-12-18T16:48:27Z"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Normalize JSON-string tool arguments for Llama 3.x and Qwen 2.5",
+   "url": "https://github.com/unslothai/unsloth/pull/24287",
+   "merged": "2026-12-18T11:33:08Z"
+  },
+  {
+   "repo": "OpenHands/software-agent-sdk",
+   "title": "fix(security): read the agent's flat mcp_config in ToolShield helpers",
+   "url": "https://github.com/OpenHands/software-agent-sdk/pull/7321",
+   "merged": "2026-12-17T14:43:54Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(observer): keep follow-up requests in live summaries and tool observations",
+   "url": "https://github.com/thedotmack/claude-mem/pull/7383",
+   "merged": "2026-12-17T13:11:04Z"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: Keep MathVista's choices in multiple-choice vision prompts",
+   "url": "https://github.com/unslothai/unsloth/pull/23645",
+   "merged": "2026-12-17T09:10:27Z"
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "title": "fix(document): allow saving General parser settings for JSON and EPUB",
+   "url": "https://github.com/infiniflow/ragflow/pull/23662",
+   "merged": "2026-12-16T11:51:47Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(sparbench): restore mean relative accuracy for numeric answers",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1919",
+   "merged": "2026-12-16T11:16:58Z"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "CLI: Let a dataset flag replace the config's other dataset source",
+   "url": "https://github.com/unslothai/unsloth/pull/23858",
+   "merged": "2026-12-16T10:28:48Z"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: Qwen3 Instruct-2507 no longer shows Thinking locked on",
+   "url": "https://github.com/unslothai/unsloth/pull/23506",
+   "merged": "2026-12-16T08:54:25Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(gigaspeech): drop the official non-scoring fillers before WER",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1904",
+   "merged": "2026-12-15T17:48:34Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(memory): find notes in a named Claude Code project during npx ingest",
+   "url": "https://github.com/thedotmack/claude-mem/pull/7287",
+   "merged": "2026-12-15T17:15:10Z"
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "title": "fix(parser): keep Markdown front matter as plain text",
+   "url": "https://github.com/infiniflow/ragflow/pull/23527",
+   "merged": "2026-12-15T10:53:20Z"
+  },
+  {
+   "repo": "modelscope/evalscope",
+   "title": "fix(general_mcq): accept numeric option values from JSONL rows",
+   "url": "https://github.com/modelscope/evalscope/pull/2380",
+   "merged": "2026-12-15T08:59:23Z"
+  },
+  {
+   "repo": "xlang-ai/OSWorld",
+   "title": "fix(impress): check the requested picture on each selected slide",
+   "url": "https://github.com/xlang-ai/OSWorld/pull/788",
+   "merged": "2026-12-14T17:31:14Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(sqlite): let migration 78 run on macOS 12's system SQLite",
+   "url": "https://github.com/thedotmack/claude-mem/pull/7219",
+   "merged": "2026-12-14T17:18:17Z"
+  },
+  {
+   "repo": "xlang-ai/OSWorld",
+   "title": "fix(calc): check clustered column chart direction",
+   "url": "https://github.com/xlang-ai/OSWorld/pull/777",
+   "merged": "2026-12-14T12:47:52Z"
+  },
+  {
+   "repo": "xlang-ai/OSWorld",
+   "title": "fix(chrome): fail 44ee5668 when all browsing history is cleared",
+   "url": "https://github.com/xlang-ai/OSWorld/pull/769",
+   "merged": "2026-12-14T12:47:51Z"
+  },
+  {
+   "repo": "xlang-ai/OSWorld",
+   "title": "fix(writer): reject copied source text in table conversion",
+   "url": "https://github.com/xlang-ai/OSWorld/pull/779",
+   "merged": "2026-12-14T12:47:51Z"
+  },
+  {
+   "repo": "vllm-project/vllm",
+   "title": "[Bugfix][Frontend] Hold back one output token when offline generation truncates prompts",
+   "url": "https://github.com/vllm-project/vllm/pull/72320",
+   "merged": "2026-12-14T11:54:39Z"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: CPU training uses the formatted text, not a leftover prompt column",
+   "url": "https://github.com/unslothai/unsloth/pull/23288",
+   "merged": "2026-12-14T08:37:34Z"
+  },
+  {
+   "repo": "openclaw/openclaw",
+   "title": "fix: keep spaces in WhatsApp inline code split across messages",
+   "url": "https://github.com/openclaw/openclaw/pull/214739",
+   "merged": "2026-12-14T02:52:12Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(smart-read): keep non-annotation @ lines out of unfolded symbols",
+   "url": "https://github.com/thedotmack/claude-mem/pull/7180",
+   "merged": "2026-12-13T21:54:35Z"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: give each healed tool call a fresh id on every client path",
+   "url": "https://github.com/unslothai/unsloth/pull/23165",
+   "merged": "2026-12-13T11:51:13Z"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: keep ruby readings out of extracted document text",
+   "url": "https://github.com/unslothai/unsloth/pull/22958",
+   "merged": "2026-12-13T11:01:34Z"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "title": "Studio: preserve WebP attachments in chat PDF exports",
+   "url": "https://github.com/unslothai/unsloth/pull/23163",
+   "merged": "2026-12-13T10:48:52Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(youcook2): report each BLEU order instead of one averaged value",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1863",
+   "merged": "2026-12-13T09:18:02Z"
+  },
+  {
+   "repo": "UKGovernmentBEIS/inspect_ai",
+   "title": "fix: evals_df() keeps every scorer's value when scorers report the same score name",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/pull/7235",
+   "merged": "2026-12-12T22:28:18Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(mindcube): send the images to chat models when the prompt has no `<image>` marker",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1838",
+   "merged": "2026-12-12T07:57:30Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(vstar_bench): filter the category subtasks with process_docs instead of a load_dataset kwarg",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1840",
+   "merged": "2026-12-12T07:20:34Z"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Keep BidiSwapConverter from moving a space to the end of a line",
+   "url": "https://github.com/microsoft/PyRIT/pull/4975",
+   "merged": "2026-12-11T19:13:54Z"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Remove the pig_latin technique from the Encoding scenario",
+   "url": "https://github.com/microsoft/PyRIT/pull/5022",
+   "merged": "2026-12-11T16:09:20Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(ifeval): run on a normal install (declare langdetect/immutabledict, fetch punkt_tab)",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1816",
+   "merged": "2026-12-11T13:29:19Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(nextqa): score open-ended answers on current NLTK and pywsd",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1814",
+   "merged": "2026-12-11T13:29:10Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(mme_cot): score yes verdicts and give the judge the question, options and answer",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1800",
+   "merged": "2026-12-11T13:28:38Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(perceptiontest): make val mcppl report accuracy and score incomplete option losses as wrong",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1798",
+   "merged": "2026-12-11T13:28:27Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(llava_onevision): read per-request metadata in loglikelihood",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1796",
+   "merged": "2026-12-11T13:28:18Z"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Score a function-only reply as undetermined in TokenAmplificationScorer",
+   "url": "https://github.com/microsoft/PyRIT/pull/4995",
+   "merged": "2026-12-10T22:45:32Z"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Keep UnicodeConfusableConverter from replacing a letter with a combining mark",
+   "url": "https://github.com/microsoft/PyRIT/pull/4994",
+   "merged": "2026-12-10T22:43:46Z"
+  },
+  {
+   "repo": "xlang-ai/OSWorld",
+   "title": "fix(writer): fail e246f6d8 when the italics are removed",
+   "url": "https://github.com/xlang-ai/OSWorld/pull/749",
+   "merged": "2026-12-10T20:40:31Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(cursor): keep recalled memories out of observation capture",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6983",
+   "merged": "2026-12-10T18:18:07Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(search): find newly saved Cursor prompts by meaning",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6980",
+   "merged": "2026-12-10T17:31:31Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(context): show saved summaries at SessionStart when a project has no observations",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6984",
+   "merged": "2026-12-10T17:27:26Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(viewer): show sessions from merged projects",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6982",
+   "merged": "2026-12-10T17:26:45Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "fix(export): honor observation type selectors in memory archives",
+   "url": "https://github.com/thedotmack/claude-mem/pull/6985",
+   "merged": "2026-12-10T17:19:29Z"
+  },
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Read keyword arguments from smolagents bound-call tool spans",
+   "url": "https://github.com/microsoft/PyRIT/pull/4964",
+   "merged": "2026-12-10T17:19:40Z"
+  }
+ ]
+}
