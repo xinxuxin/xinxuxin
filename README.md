@@ -12,14 +12,14 @@ I build AI end to end: how models learn, how agents act, how machines carry it i
 ### What I build
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-llms-dark.svg"><img alt="01 Models, Learn: how intelligence is made" src="assets/area-llms.svg" width="49.6%"></picture>
-<a href="https://github.com/xinxuxin/tracefix"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-agents-dark.svg"><img alt="02 Agents, Act: models that do real work for real people" src="assets/area-agents.svg" width="49.6%"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-robotics-dark.svg"><img alt="03 Machines, Embody: intelligence in the physical world" src="assets/area-robotics.svg" width="49.6%"></picture>
-<a href="https://arxiv.org/abs/2609.39037"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-research-dark.svg"><img alt="04 Trust, Verify: knowing when AI is right" src="assets/area-research.svg" width="49.6%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-llms-dark.svg"><img alt="01 Models, Learn: the data, training and inference that turn raw compute into real skill" src="assets/area-llms.svg" width="49.6%"></picture>
+<a href="https://github.com/xinxuxin/tracefix"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-agents-dark.svg"><img alt="02 Agents, Act: agents that take on real work and finish it, and benchmarks that show when they don't" src="assets/area-agents.svg" width="49.6%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-robotics-dark.svg"><img alt="03 Machines, Embody: intelligence off the screen and into robots, with simulation fast enough to build on" src="assets/area-robotics.svg" width="49.6%"></picture>
+<a href="https://arxiv.org/abs/2609.39037"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/area-research-dark.svg"><img alt="04 Trust, Verify: knowing when AI is right, and catching it when it isn't" src="assets/area-research.svg" width="49.6%"></picture></a>
 </p>
 
 <a href="https://github.com/xinxuxin/keystone-bench">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xinxuxin/xinxuxin/output/keystone-dark.svg"><img alt="Keystone: a clinical decision-evidence benchmark" src="https://raw.githubusercontent.com/xinxuxin/xinxuxin/output/keystone.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xinxuxin/xinxuxin/output/keystone-dark.svg"><img alt="Keystone, a clinical benchmark: take away the one fact an answer rests on. Does the AI change its mind?" src="https://raw.githubusercontent.com/xinxuxin/xinxuxin/output/keystone.svg" width="100%"></picture>
 </a>
 
 ### Open source

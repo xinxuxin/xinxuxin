@@ -1,33 +1,34 @@
-"""Static profile art: research finding tiles and the career timeline.
+"""Profile art: the four "What I build" cards and the career timeline.
 
 Run: python3 scripts/make_static.py assets
-Every number on a tile is quoted from the linked paper's abstract.
 """
 import sys
+
+from area_art import ART, still
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "assets"
 SANS = 'ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif'
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
 THEMES = {
     "light": dict(bg="#ffffff", border="#e5e7eb", text="#0b1220", sub="#4b5563", mono="#9ca3af",
-                  acc="#5b88bd", soft="#e8f0f9", line="#e5e7eb"),
+                  acc="#5b88bd", soft="#e8f0f9", line="#e5e7eb", rail="#dfe4ea", warn="#d9822b", glow=".10"),
     "dark": dict(bg="#0d1117", border="#30363d", text="#e6edf3", sub="#9da7b3", mono="#6e7681",
-                 acc="#9fc2e7", soft="#1b2c40", line="#30363d"),
+                 acc="#9fc2e7", soft="#1b2c40", line="#30363d", rail="#30363d", warn="#e3a04f", glow=".13"),
 }
 
 TILES = [
-    ("llms", "01 · MODELS", "Learn", "",
-     ["How intelligence is made: the data, the", "training and the inference that turn", "computation into capability."],
-     "BYTEDANCE · 50K+ TRAINING RECORDS"),
-    ("agents", "02 · AGENTS", "Act", "",
-     ["Turning models into systems that take", "action and do real work for real people,", "every day."],
-     "ERAGON · 5 AGENT BENCHMARKS"),
-    ("robotics", "03 · MACHINES", "Embody", "",
-     ["Carrying intelligence out of the screen", "and into robots that move through", "the physical world."],
-     "RAPYUTA ROBOTICS · 20× FASTER SIM"),
-    ("research", "04 · TRUST", "Verify", "",
-     ["Knowing when AI is right and when it", "isn't, so people can hand it work that", "matters."],
-     "KEYSTONE · 2 ORALS IN 2026"),
+    ("llms", "01 · MODELS", "Learn",
+     ["The data, training and inference that", "turn raw compute into real skill."],
+     "50K+", "training records · ByteDance"),
+    ("agents", "02 · AGENTS", "Act",
+     ["Agents that take on real work and finish it,", "and benchmarks that show when they don't."],
+     "5", "agent benchmarks · Eragon"),
+    ("robotics", "03 · MACHINES", "Embody",
+     ["Intelligence off the screen and into robots,", "with simulation fast enough to build on."],
+     "20×", "faster simulation · Rapyuta Robotics"),
+    ("research", "04 · TRUST", "Verify",
+     ["Knowing when AI is right, and catching it", "when it isn't, so people can rely on it."],
+     "2", "oral papers in 2026"),
 ]
 
 PATH = [
@@ -41,23 +42,31 @@ PATH = [
 
 
 def tile(t, c):
-    _, label, num, unit, body, src = t
-    W, H = 600, 300
-    lines = "".join(f'<text class="b" x="40" y="{176 + i * 27}">{s}</text>' for i, s in enumerate(body))
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{label}: {num} {unit}. {' '.join(body)}">
+    key, label, word, body, num, src = t
+    W, H = 600, 330
+    art = ART[key](c)
+    lines = "".join(f'<text class="b" x="40" y="{218 + i * 30}">{x}</text>' for i, x in enumerate(body))
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{label}: {word}. {' '.join(body)} {num} {src}.">
 <style>
-.l{{font:600 14px {MONO};fill:{c["acc"]};letter-spacing:2px}}
-.n{{font:700 64px {SANS};fill:{c["text"]};letter-spacing:-2.5px}}
-.b{{font:400 19px {SANS};fill:{c["sub"]}}}
-.s{{font:500 12.5px {MONO};fill:{c["mono"]};letter-spacing:1.4px}}
-.u{{font:500 20px {SANS};fill:{c["sub"]}}}
+.l{{font:600 15px {MONO};fill:{c["acc"]};letter-spacing:2px}}
+.n{{font:700 66px {SANS};fill:{c["text"]};letter-spacing:-2.6px}}
+.b{{font:400 22.5px {SANS};fill:{c["sub"]};letter-spacing:-.1px}}
+.v{{font:700 20px {SANS};fill:{c["text"]};letter-spacing:-.3px}}
+.s{{font:400 18px {SANS};fill:{c["mono"]}}}
+.still{{display:none}}
+@media (prefers-reduced-motion:reduce){{.live{{display:none}}.still{{display:inline}}}}
 </style>
+<defs><radialGradient id="g"><stop offset="0" stop-color="{c["acc"]}" stop-opacity="{c["glow"]}"/><stop offset="1" stop-color="{c["acc"]}" stop-opacity="0"/></radialGradient>
+<clipPath id="k"><rect x="2" y="2" width="{W - 4}" height="{H - 4}" rx="17"/></clipPath></defs>
 <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="18" fill="{c["bg"]}" stroke="{c["border"]}"/>
+<g clip-path="url(#k)"><ellipse cx="462" cy="102" rx="210" ry="150" fill="url(#g)"/></g>
+<g class="live">{art}</g>
+<g class="still">{still(art)}</g>
 <rect x="40" y="38" width="22" height="3" rx="1.5" fill="{c["acc"]}"/>
 <text class="l" x="72" y="45">{label}</text>
-<text x="38" y="128"><tspan class="n">{num}</tspan><tspan class="u" dx="12">{unit}</tspan></text>
+<text class="n" x="37" y="132">{word}</text>
 {lines}
-<text class="s" x="40" y="{H - 30}">{src}</text>
+<text x="40" y="{H - 34}"><tspan class="v">{num}</tspan><tspan class="s" dx="8">{src}</tspan></text>
 </svg>
 '''
 

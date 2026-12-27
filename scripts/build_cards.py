@@ -145,24 +145,56 @@ def merged_elsewhere():
 
 def keystone_svg(star, c):
     W, H = 1200, 250
-    stats = [("7,419", "CONTROLLED VARIANTS"), ("1,260", "HEALTHBENCH SOURCES"), ("10", "AI SYSTEMS"), (star, "GITHUB STARS")]
+    stats = [("7,419", "controlled variants"), ("1,260", "HealthBench sources"), ("10", "AI systems tested"), (star, "GitHub stars")]
     stat_svg = "".join(
         f'<text class="sn" x="{256 + i * 220}" y="190">{v}</text><text class="sl" x="{256 + i * 220}" y="215">{k}</text>'
         for i, (v, k) in enumerate(stats))
+    # The keystone is pulled out, the arch gives, and it settles once the stone is back.
+    D = 9
+    stone = lambda *ds: "".join(f'<path d="{d}" fill="{c["stone"]}"/>' for d in ds)
+    left = stone("M38.01 73.39 L8.02 72.55 A52.0 52.0 0 0 0 16.09 46.14 L41.42 62.21 A22.0 22.0 0 0 1 38.01 73.39 Z", "M42.34 60.88 L18.25 43.00 A52.0 52.0 0 0 0 40.02 25.99 L51.55 53.69 A22.0 22.0 0 0 1 42.34 60.88 Z")
+    right = stone("M68.45 53.69 L79.98 25.99 A52.0 52.0 0 0 0 101.75 43.00 L77.66 60.88 A22.0 22.0 0 0 1 68.45 53.69 Z", "M78.58 62.21 L103.91 46.14 A52.0 52.0 0 0 0 111.98 72.55 L81.99 73.39 A22.0 22.0 0 0 1 78.58 62.21 Z")
+    leg = stone("M8.00 74.00 L38.00 74.00 L38.00 100.00 L8.00 100.00 Z", "M82.00 74.00 L112.00 74.00 L112.00 100.00 L82.00 100.00 Z")
+    KEY = "M53.06 53.12 L42.01 19.91 A57.0 57.0 0 0 0 77.99 19.91 L66.94 53.12 A22.0 22.0 0 0 1 53.06 53.12 Z"
+
+    def move(attr, frames, ease="0.45 0 0.2 1"):
+        kt = ";".join(f"{t / D:.3f}" for t, _ in frames)
+        vals = ";".join(str(v) for _, v in frames)
+        tag = "animate" if attr == "opacity" else "animateTransform"
+        kind = "" if attr == "opacity" else f' type="{attr}"'
+        name = "opacity" if attr == "opacity" else "transform"
+        return (f'<{tag} attributeName="{name}"{kind} values="{vals}" keyTimes="{kt}" calcMode="spline" '
+                f'keySplines="{";".join([ease] * (len(frames) - 1))}" dur="{D}s" repeatCount="indefinite"/>')
+
+    def lean(px, py, a):
+        r = lambda v: f"{v} {px} {py}"
+        return move("rotate", [(0, r(0)), (2.1, r(0)), (2.7, r(a)), (3.1, r(a * .8)), (5.3, r(a * .8)), (6.1, r(0)), (D, r(0))])
+
+    lift = move("translate", [(0, "0 0"), (1.3, "0 0"), (2.5, "0 -17"), (5.4, "0 -17"), (6.3, "0 0"), (6.5, "0 -1.6"), (6.75, "0 0"), (D, "0 0")])
+    ghost = move("opacity", [(0, 0), (1.8, 0), (2.6, .9), (5.3, .9), (5.9, 0), (D, 0)])
+    arch = f'''<g transform="translate(58 62) scale(1.38)">
+{leg}
+<g>{lean(23, 74, 4.5)}{left}</g>
+<g>{lean(97, 74, -4.5)}{right}</g>
+<path d="{KEY}" fill="none" stroke="{c["acc"]}" stroke-width="1.4" stroke-dasharray="1 4" stroke-linecap="round" opacity="0">{ghost}</path>
+<g>{lift}<path d="{KEY}" fill="{c["key"]}"/></g></g>'''
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Keystone: a clinical decision-evidence benchmark">
 <style>
 .k{{font:700 38px {SANS};fill:{c["text"]};letter-spacing:-.8px}}
-.d{{font:400 21px {SANS};fill:{c["sub"]}}}
-.e{{font:600 13px {MONO};fill:{c["acc"]};letter-spacing:1.6px}}
+.d{{font:400 22px {SANS};fill:{c["sub"]}}}
+.e{{font:600 14px {MONO};fill:{c["acc"]};letter-spacing:1.6px}}
 .sn{{font:700 30px {SANS};fill:{c["text"]};letter-spacing:-.5px}}
-.sl{{font:500 12.5px {MONO};fill:{c["mono"]};letter-spacing:1.4px}}
+.sl{{font:400 17px {SANS};fill:{c["mono"]}}}
+.still{{display:none}}
+@media (prefers-reduced-motion:reduce){{.live{{display:none}}.still{{display:inline}}}}
 .ar{{font:400 26px {SANS};fill:{c["mono"]}}}
 </style>
 <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="18" fill="{c["bg"]}" stroke="{c["border"]}"/>
-<g transform="translate(58 58) scale(1.38)"><path d="M38.01 73.39 L8.02 72.55 A52.0 52.0 0 0 0 16.09 46.14 L41.42 62.21 A22.0 22.0 0 0 1 38.01 73.39 Z" fill="{c["stone"]}"/><path d="M42.34 60.88 L18.25 43.00 A52.0 52.0 0 0 0 40.02 25.99 L51.55 53.69 A22.0 22.0 0 0 1 42.34 60.88 Z" fill="{c["stone"]}"/><path d="M68.45 53.69 L79.98 25.99 A52.0 52.0 0 0 0 101.75 43.00 L77.66 60.88 A22.0 22.0 0 0 1 68.45 53.69 Z" fill="{c["stone"]}"/><path d="M78.58 62.21 L103.91 46.14 A52.0 52.0 0 0 0 111.98 72.55 L81.99 73.39 A22.0 22.0 0 0 1 78.58 62.21 Z" fill="{c["stone"]}"/><path d="M8.00 74.00 L38.00 74.00 L38.00 100.00 L8.00 100.00 Z" fill="{c["stone"]}"/><path d="M82.00 74.00 L112.00 74.00 L112.00 100.00 L82.00 100.00 Z" fill="{c["stone"]}"/><path d="M53.06 53.12 L42.01 19.91 A57.0 57.0 0 0 0 77.99 19.91 L66.94 53.12 A22.0 22.0 0 0 1 53.06 53.12 Z" fill="{c["key"]}"/></g>
+<g class="live">{arch}</g>
+<g class="still">{re.sub(r"<animate[^>]*/>", "", arch)}</g>
 <text class="e" x="256" y="62">FEATURED · OPEN-SOURCE BENCHMARK</text>
 <text class="k" x="254" y="108">Keystone</text>
-<text class="d" x="256" y="142">Pull the one fact a clinical answer rests on: does the action move with it?</text>
+<text class="d" x="256" y="142">Take away the one fact a clinical answer rests on. Does the AI change its mind?</text>
 {stat_svg}
 <text class="ar" x="{W - 64}" y="112" text-anchor="end">↗</text>
 </svg>
