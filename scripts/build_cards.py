@@ -19,10 +19,10 @@ MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
 THEMES = {
     "light": dict(bg="#ffffff", border="#e5e7eb", text="#0b1220", sub="#4b5563", mono="#9ca3af",
                   acc="#5b88bd", levels=["#eef0f3", "#dde8f5", "#b6cfea", "#86acd8", "#5b88bd"],
-                  sweep="#5b88bd", stone="#c7c7cc", key="#1d1d1f"),
+                  sweep="#5b88bd", glint="#ffffff", stone="#c7c7cc", key="#1d1d1f"),
     "dark": dict(bg="#0d1117", border="#30363d", text="#e6edf3", sub="#9da7b3", mono="#6e7681",
                  acc="#9fc2e7", levels=["#161b22", "#1c2b3d", "#30547a", "#5b88bd", "#acccee"],
-                 sweep="#ffffff", stone="#48484a", key="#f5f5f7"),
+                 sweep="#ffffff", glint="#ffffff", stone="#48484a", key="#f5f5f7"),
 }
 
 
@@ -57,15 +57,24 @@ def calendar():
     return days, total.group(1), {k: v or 0 for k, v in counts.items()}
 
 
-def grid_svg(days, total, c):
+def shades(counts):
+    """Colour step (0-4) per day by rank among active days, so one huge month does not flatten the rest."""
+    active = sorted(v for v in counts.values() if v > 0)
+    cut = [active[int(len(active) * q)] for q in (.35, .65, .88)] if active else []
+    return {d: 0 if v <= 0 else 1 + sum(v >= x for x in cut) for d, v in counts.items()}
+
+
+def grid_svg(days, total, c, counts):
     W, PAD, TOP = 1200, 56, 92
     first = days[0][0] - dt.timedelta(days=(days[0][0].weekday() + 1) % 7)  # Sunday on or before
     cols = (days[-1][0] - first).days // 7 + 1
     pitch = (W - 2 * PAD) / cols
     size = pitch - 4
     H = TOP + 7 * pitch + 58
+    level = shades(counts)
     cells, months, seen = [], [], set()
-    for d, lv in days:
+    for d, _ in days:
+        lv = level[d]
         col, row = (d - first).days // 7, (d.weekday() + 1) % 7
         x, y = PAD + col * pitch, TOP + row * pitch
         cells.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{size:.1f}" height="{size:.1f}" rx="3.2" fill="{c["levels"][lv]}"/>')
@@ -166,16 +175,20 @@ def keystone_svg(star, c):
         return (f'<{tag} attributeName="{name}"{kind} values="{vals}" keyTimes="{kt}" calcMode="spline" '
                 f'keySplines="{";".join([ease] * (len(frames) - 1))}" dur="{D}s" repeatCount="indefinite"/>')
 
-    def lean(px, py, a):
-        r = lambda v: f"{v} {px} {py}"
-        return move("rotate", [(0, r(0)), (2.1, r(0)), (2.7, r(a)), (3.1, r(a * .8)), (5.3, r(a * .8)), (6.1, r(0)), (D, r(0))])
+    def lean(px, py, a, t0, t1):
+        """Tip by a degrees from t0, rock once, hold, and come back upright at t1."""
+        r = lambda v: f"{v:.2f} {px} {py}"
+        return move("rotate", [(0, r(0)), (t0, r(0)), (t0 + .45, r(a)), (t0 + .8, r(a * .72)), (t0 + 1.1, r(a * .86)),
+                               (t1 - .7, r(a * .86)), (t1, r(0)), (D, r(0))])
 
-    lift = move("translate", [(0, "0 0"), (1.3, "0 0"), (2.5, "0 -17"), (5.4, "0 -17"), (6.3, "0 0"), (6.5, "0 -1.6"), (6.75, "0 0"), (D, "0 0")])
-    ghost = move("opacity", [(0, 0), (1.8, 0), (2.6, .9), (5.3, .9), (5.9, 0), (D, 0)])
+    # Upper stones have lost their support first and lean further; they are nested, so they also ride on the lower ones.
+    lift = move("translate", [(0, "0 0"), (1.2, "0 0"), (2.2, "0 -21"), (5.4, "0 -21"), (6.5, "0 0"), (6.7, "0 -1.6"), (6.95, "0 0"), (D, "0 0")])
+    ghost = move("opacity", [(0, 0), (1.8, 0), (2.5, .9), (5.4, .9), (6.1, 0), (D, 0)])
+    (l1, l2), (r1, r2) = (re.findall(r"<path[^>]*/>", x) for x in (left, right))
     arch = f'''<g transform="translate(58 62) scale(1.38)">
 {leg}
-<g>{lean(23, 74, 4.5)}{left}</g>
-<g>{lean(97, 74, -4.5)}{right}</g>
+<g>{lean(23, 74, 3.4, 2.0, 6.3)}{l1}<g>{lean(29, 53, 6.5, 1.75, 6.2)}{l2}</g></g>
+<g>{lean(97, 74, -3.4, 2.1, 6.3)}{r2}<g>{lean(91, 53, -6.5, 1.85, 6.2)}{r1}</g></g>
 <path d="{KEY}" fill="none" stroke="{c["acc"]}" stroke-width="1.4" stroke-dasharray="1 4" stroke-linecap="round" opacity="0">{ghost}</path>
 <g>{lift}<path d="{KEY}" fill="{c["key"]}"/></g></g>'''
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Keystone: a clinical decision-evidence benchmark">
@@ -199,6 +212,26 @@ def keystone_svg(star, c):
 <text class="ar" x="{W - 64}" y="112" text-anchor="end">↗</text>
 </svg>
 '''
+
+
+def glint(c, boxes, wait, every=8):
+    """A soft light that passes over a chart now and then, clipped to its bars. Images cannot know
+    when they scroll into view, so a play-once entrance alone is usually missed."""
+    x0 = min(b[0] for b in boxes)
+    x1 = max(b[0] + b[2] for b in boxes)
+    y0 = min(b[1] for b in boxes)
+    y1 = max(b[1] + b[3] for b in boxes)
+    w = max(90, (x1 - x0) * .28)
+    clip = "".join(f'<rect x="{x:.1f}" y="{y:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="{r}"/>' for x, y, bw, bh, r in boxes)
+    i = f"g{int(x0)}"
+    css = (f".{i}{{animation:{i} {every}s cubic-bezier(.45,0,.3,1) {wait}s infinite;opacity:0}}"
+           f"@keyframes {i}{{0%{{transform:none;opacity:1}}26%{{opacity:1}}30%,100%{{transform:translateX({x1 - x0 + w:.0f}px);opacity:0}}}}"
+           f"@media (prefers-reduced-motion:reduce){{.{i}{{animation:none}}}}")
+    svg = (f'<defs><linearGradient id="{i}l"><stop offset="0" stop-color="{c["glint"]}" stop-opacity="0"/>'
+           f'<stop offset=".5" stop-color="{c["glint"]}" stop-opacity=".55"/><stop offset="1" stop-color="{c["glint"]}" stop-opacity="0"/></linearGradient>'
+           f'<clipPath id="{i}c">{clip}</clipPath></defs>'
+           f'<g clip-path="url(#{i}c)"><rect class="{i}" x="{x0 - w:.1f}" y="{y0:.1f}" width="{w:.1f}" height="{y1 - y0:.1f}" fill="url(#{i}l)"/></g>')
+    return css, svg
 
 
 def lines_shipped():
@@ -233,12 +266,13 @@ def shipping_svg(counts, total, c, lines=None):
     circ = 2 * 3.14159265 * R
     X0, X1, BASE, BH = 600, 1140, 232, 150
     bw = (X1 - X0) / 12
-    bars = []
+    bars, boxes = [], []
     def compact(v):
         return f"{v / 1000:.1f}k" if v >= 1000 else str(v)
     for i, ((yy, mm), v) in enumerate(zip(months, per)):
         h = max(3, BH * (v / top) ** .5)  # square-root scale, so quieter months stay visible
         x = X0 + i * bw + 6
+        boxes.append((x, BASE - h, bw - 12, h, 4))
         bars.append(f'<rect class="bar" x="{x:.1f}" y="{BASE - h:.1f}" width="{bw - 12:.1f}" height="{h:.1f}" rx="4" '
                     f'fill="{c["levels"][4] if v == top else c["levels"][3]}" style="animation-delay:{.15 + i * .06:.2f}s"/>'
                     f'<text class="ml" x="{x + (bw - 12) / 2:.1f}" y="{BASE + 24}" text-anchor="middle">{dt.date(yy, mm, 1).strftime("%b").upper()}</text>')
@@ -249,6 +283,7 @@ def shipping_svg(counts, total, c, lines=None):
     top_y, step = (118, 62) if len(stats) == 3 else (94, 55)
     stat_svg = "".join(f'<text class="{"sn wide" if k.startswith("LINES") else "sn"}" x="300" y="{top_y + i * step}">{v}</text><text class="sl" x="300" y="{top_y + 21 + i * step}">{k}</text>'
                        for i, (v, k) in enumerate(stats))
+    gcss, gsvg = glint(c, boxes, 3)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Active on {pct}% of days in the last year; longest streak {best} days; {total} contributions">
 <style>
 .e{{font:600 13px {MONO};fill:{c["acc"]};letter-spacing:1.6px}}
@@ -262,6 +297,7 @@ def shipping_svg(counts, total, c, lines=None):
 @keyframes ring{{to{{stroke-dashoffset:{circ * (1 - pct / 100):.1f}}}}}
 @keyframes grow{{to{{transform:scaleY(1)}}}}
 @media (prefers-reduced-motion:reduce){{.ring{{animation:none;stroke-dashoffset:{circ * (1 - pct / 100):.1f}}}.bar{{animation:none;transform:none}}}}
+{gcss}
 </style>
 <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="18" fill="{c["bg"]}" stroke="{c["border"]}"/>
 <text class="e" x="56" y="50">SHIPPING · LAST 12 MONTHS</text>
@@ -273,6 +309,7 @@ def shipping_svg(counts, total, c, lines=None):
 {stat_svg}
 <line x1="{X0}" y1="{BASE + .5}" x2="{X1}" y2="{BASE + .5}" stroke="{c["border"]}"/>
 {"".join(bars)}
+{gsvg}
 </svg>
 """
 
@@ -317,10 +354,11 @@ def scholar_svg(d, c):
     years = sorted(d["by_year"].items())
     top = max(v for _, v in years) or 1
     X0, BASE, BH, bw = 560, 232, 140, 58
-    cols = []
+    cols, boxes, rows = [], [], []
     for i, (yr, v) in enumerate(years):
         h = max(3, BH * v / top)
         x = X0 + i * (bw + 22)
+        boxes.append((x, BASE - h, bw, h, 5))
         cols.append(f'<rect class="bar" x="{x}" y="{BASE - h:.1f}" width="{bw}" height="{h:.1f}" rx="5" fill="{c["levels"][4] if v == top else c["levels"][3]}" style="animation-delay:{.2 + i * .12:.2f}s"/>'
                     f'<text class="bv" x="{x + bw / 2}" y="{BASE - h - 10:.1f}" text-anchor="middle">{v}</text>'
                     f'<text class="ml" x="{x + bw / 2}" y="{BASE + 24}" text-anchor="middle">{yr}</text>')
@@ -331,6 +369,7 @@ def scholar_svg(d, c):
         title = p["title"][0].upper() + p["title"][1:]
         title = esc(title if len(title) <= 52 else title[:50].rstrip(" :,") + "…")
         y = 96 + i * 54
+        rows.append((TX, y + 10, (1140 - TX - 40) * p["citations"] / tmax, 6, 3))
         tops.append(f'<text class="tt" x="{TX}" y="{y}">{title}</text>'
                     f'<rect x="{TX}" y="{y + 10}" width="{(1140 - TX - 40) * p["citations"] / tmax:.1f}" height="6" rx="3" fill="{c["levels"][3]}"/>'
                     f'<text class="bv" x="1140" y="{y + 17}" text-anchor="end">{p["citations"]}</text>')
@@ -338,6 +377,8 @@ def scholar_svg(d, c):
     stat_svg = "".join(f'<text class="sn" x="{56 + i * 150}" y="150">{v}</text><text class="sl" x="{58 + i * 150}" y="176">{k}</text>'
                        for i, (v, k) in enumerate(stats))
     fetched = dt.date.fromisoformat(d["fetched"]).strftime("%d %b %Y").upper()
+    gcss, gsvg = glint(c, boxes, 3)
+    rcss, rsvg = glint(c, rows, 4)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Google Scholar: {d["citations"]} citations, h-index {d["h_index"]}, {d["papers"]} papers">
 <style>
 .e{{font:600 13px {MONO};fill:{c["acc"]};letter-spacing:1.6px}}
@@ -348,6 +389,7 @@ def scholar_svg(d, c):
 .bar{{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .9s cubic-bezier(.3,0,.2,1) forwards}}
 @keyframes grow{{to{{transform:scaleY(1)}}}}
 @media (prefers-reduced-motion:reduce){{.bar{{animation:none;transform:none}}}}
+{gcss}{rcss}
 </style>
 <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="18" fill="{c["bg"]}" stroke="{c["border"]}"/>
 <text class="e" x="56" y="50">RESEARCH · GOOGLE SCHOLAR</text>
@@ -356,8 +398,10 @@ def scholar_svg(d, c):
 <text class="pl" x="{X0}" y="50">CITATIONS PER YEAR</text>
 <line x1="{X0 - 10}" y1="{BASE + .5}" x2="{X0 + len(years) * (bw + 22) - 12}" y2="{BASE + .5}" stroke="{c["border"]}"/>
 {"".join(cols)}
+{gsvg}
 <text class="pl" x="{TX}" y="50">MOST CITED</text>
 {"".join(tops)}
+{rsvg}
 </svg>
 """
 
@@ -370,7 +414,7 @@ def main():
     lines = lines_shipped()
     for name, c in THEMES.items():
         suffix = "" if name == "light" else "-dark"
-        open(f"{OUT}/contributions{suffix}.svg", "w").write(grid_svg(days, total, c))
+        open(f"{OUT}/contributions{suffix}.svg", "w").write(grid_svg(days, total, c, counts))
         open(f"{OUT}/keystone{suffix}.svg", "w").write(keystone_svg(star, c))
         open(f"{OUT}/shipping{suffix}.svg", "w").write(shipping_svg(counts, total, c, lines))
         open(f"{OUT}/scholar{suffix}.svg", "w").write(scholar_svg(sch, c))

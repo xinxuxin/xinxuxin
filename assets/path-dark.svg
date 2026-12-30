@@ -8,31 +8,38 @@
 .draw{stroke:#9fc2e7;stroke-width:2;stroke-dasharray:940;stroke-dashoffset:940;animation:draw 1.6s cubic-bezier(.6,0,.2,1) .2s forwards}
 .node{opacity:0;animation:in .5s ease-out forwards}
 .pulse{fill:none;stroke:#9fc2e7;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+.hit{fill:#9fc2e7;opacity:0;transform-box:fill-box;transform-origin:center;animation:hit 9s ease-out infinite}
+.run{opacity:0;animation:run 9s linear 2s infinite}
+@keyframes hit{0%{opacity:0;transform:scale(1)}2%{opacity:1;transform:scale(1.55)}14%,100%{opacity:0;transform:scale(1)}}
+@keyframes run{0%,6.67%{transform:none;opacity:0}9.44%{opacity:1}52.22%{opacity:1}53.33%,100%{transform:translateX(940px);opacity:0}}
 @keyframes draw{to{stroke-dashoffset:0}}
 @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @keyframes pulse{0%{transform:scale(.8);opacity:.9}100%{transform:scale(2.4);opacity:0}}
-@media (prefers-reduced-motion:reduce){.draw{animation:none;stroke-dashoffset:0}.node{animation:none;opacity:1}.pulse{animation:none;opacity:0}}
+@media (prefers-reduced-motion:reduce){.draw{animation:none;stroke-dashoffset:0}.node{animation:none;opacity:1}.pulse,.hit,.run{animation:none;opacity:0}}
 </style>
+<defs><linearGradient id="pt"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+<clipPath id="pc"><rect x="130" y="100" width="952" height="24"/></clipPath></defs>
 <rect x="1" y="1" width="1198" height="248" rx="18" fill="#0d1117" stroke="#30363d"/>
 <line class="track" x1="130" y1="112" x2="1070" y2="112"/>
 <line class="draw" x1="130" y1="112" x2="1070" y2="112"/>
+<g clip-path="url(#pc)"><g class="run"><rect x="-20" y="110" width="150" height="4" rx="2" fill="url(#pt)"/><circle cx="130" cy="112" r="9" fill="#ffffff" opacity=".22"/><circle cx="130" cy="112" r="3.6" fill="#ffffff"/></g></g>
 <g class="node" style="animation-delay:0.25s">
-<text class="yr" x="130" y="86" text-anchor="middle">2020</text><circle cx="130" cy="112" r="6" fill="#0d1117" stroke="#9fc2e7" stroke-width="2.5"/>
+<text class="yr" x="130" y="86" text-anchor="middle">2020</text><circle cx="130" cy="112" r="6" fill="#0d1117" stroke="#9fc2e7" stroke-width="2.5"/><circle class="hit" cx="130" cy="112" r="6" style="animation-delay:2.60s"/>
 <text class="org" x="130" y="156" text-anchor="middle">Waterloo</text>
 <text class="role" x="130" y="180" text-anchor="middle">B.Math.</text></g><g class="node" style="animation-delay:0.47s">
-<text class="yr" x="318" y="86" text-anchor="middle">2023</text><circle cx="318" cy="112" r="6" fill="#0d1117" stroke="#9fc2e7" stroke-width="2.5"/>
+<text class="yr" x="318" y="86" text-anchor="middle">2023</text><circle cx="318" cy="112" r="6" fill="#0d1117" stroke="#9fc2e7" stroke-width="2.5"/><circle class="hit" cx="318" cy="112" r="6" style="animation-delay:3.44s"/>
 <text class="org" x="318" y="156" text-anchor="middle">Q Toys Canada</text>
 <text class="role" x="318" y="180" text-anchor="middle">Co-founder &amp; CEO</text></g><g class="node" style="animation-delay:0.69s">
-<text class="yr" x="506" y="86" text-anchor="middle">2024</text><circle cx="506" cy="112" r="6" fill="#0d1117" stroke="#9fc2e7" stroke-width="2.5"/>
+<text class="yr" x="506" y="86" text-anchor="middle">2024</text><circle cx="506" cy="112" r="6" fill="#0d1117" stroke="#9fc2e7" stroke-width="2.5"/><circle class="hit" cx="506" cy="112" r="6" style="animation-delay:4.28s"/>
 <text class="org" x="506" y="156" text-anchor="middle">Rapyuta</text>
 <text class="role" x="506" y="180" text-anchor="middle">Robots, Tokyo</text></g><g class="node" style="animation-delay:0.91s">
-<text class="yr" x="694" y="86" text-anchor="middle">2025</text><circle cx="694" cy="112" r="6" fill="#0d1117" stroke="#9fc2e7" stroke-width="2.5"/>
+<text class="yr" x="694" y="86" text-anchor="middle">2025</text><circle cx="694" cy="112" r="6" fill="#0d1117" stroke="#9fc2e7" stroke-width="2.5"/><circle class="hit" cx="694" cy="112" r="6" style="animation-delay:5.12s"/>
 <text class="org" x="694" y="156" text-anchor="middle">Carnegie Mellon</text>
 <text class="role" x="694" y="180" text-anchor="middle">M.S. AI Systems</text></g><g class="node" style="animation-delay:1.13s">
-<text class="yr" x="882" y="86" text-anchor="middle">2026</text><circle cx="882" cy="112" r="6" fill="#0d1117" stroke="#9fc2e7" stroke-width="2.5"/>
+<text class="yr" x="882" y="86" text-anchor="middle">2026</text><circle cx="882" cy="112" r="6" fill="#0d1117" stroke="#9fc2e7" stroke-width="2.5"/><circle class="hit" cx="882" cy="112" r="6" style="animation-delay:5.96s"/>
 <text class="org" x="882" y="156" text-anchor="middle">ByteDance</text>
 <text class="role" x="882" y="180" text-anchor="middle">Language models</text></g><g class="node" style="animation-delay:1.35s">
-<text class="yr" x="1070" y="86" text-anchor="middle">2026</text><text class="now" x="1070" y="62" text-anchor="middle">NOW</text><circle class="pulse" cx="1070" cy="112" r="9" style="animation-delay:1.95s"/><circle cx="1070" cy="112" r="7" fill="#9fc2e7"/>
+<text class="yr" x="1070" y="86" text-anchor="middle">2026</text><text class="now" x="1070" y="62" text-anchor="middle">NOW</text><circle class="pulse" cx="1070" cy="112" r="9" style="animation-delay:1.95s"/><circle cx="1070" cy="112" r="7" fill="#9fc2e7"/><circle class="hit" cx="1070" cy="112" r="7" style="animation-delay:6.80s"/>
 <text class="org" x="1070" y="156" text-anchor="middle">Eragon</text>
 <text class="role" x="1070" y="180" text-anchor="middle">Building agents</text></g>
 </svg>
