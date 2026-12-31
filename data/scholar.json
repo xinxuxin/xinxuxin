@@ -1,10 +1,10 @@
 {
- "citations": 706,
+ "citations": 707,
  "h_index": 14,
  "i10_index": 14,
  "by_year": {
   "2025": 110,
-  "2026": 577
+  "2026": 578
  },
  "papers": 18,
  "top": [
@@ -21,5 +21,5 @@
    "citations": 27
   }
  ],
- "fetched": "2026-12-29"
+ "fetched": "2026-12-31"
 }
