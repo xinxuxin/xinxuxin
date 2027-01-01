@@ -5,7 +5,7 @@
 
 ### Hi, I'm Xin
 
-I build AI end to end: how models learn, how agents act, how machines carry it into the world, and how we come to trust all of it. I've worked across that whole arc, from language models to robots, and co-founded and ran a company as CEO. Today I'm building at **Eragon**.
+I build AI end to end: how models learn, how agents act, how machines carry it into the world, and how we come to trust all of it. I've worked across that whole arc, from language models at ByteDance to robot simulation at Rapyuta Robotics. Today I'm building at **Eragon**.
 
 [Google Scholar](https://scholar.google.com/citations?user=VAVwY2UAAAAJ) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/xinxuxin/)
 
