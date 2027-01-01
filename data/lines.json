@@ -1,10 +1,10 @@
 {
- "from": "2025-12-26",
- "to": "2026-12-26",
- "merged_prs": 4389,
- "bulk_prs_left_out": 208,
+ "from": "2025-12-31",
+ "to": "2026-12-31",
+ "merged_prs": 4732,
+ "bulk_prs_left_out": 211,
  "bulk_threshold": 10000,
- "lines_added": 4565754,
- "lines_removed": 1444190,
- "fetched": "2026-12-26"
+ "lines_added": 4743647,
+ "lines_removed": 1467849,
+ "fetched": "2026-12-31"
 }
