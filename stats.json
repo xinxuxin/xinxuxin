@@ -1,0 +1,332 @@
+{
+ "scholar": {
+  "citations": 707,
+  "h_index": 14,
+  "i10_index": 14,
+  "by_year": {
+   "2025": 110,
+   "2026": 578
+  },
+  "papers": 18,
+  "top": [
+   {
+    "title": "Reasoning shortcuts and value symmetries: What symmetry permits, architecture realizes, and optimization selects",
+    "citations": 224
+   },
+   {
+    "title": "Enhancing optimization through innovation: The multi-strategy improved black widow optimization algorithm (MSBWOA)",
+    "citations": 29
+   },
+   {
+    "title": "Collusion with competitive marginals: Price-level audits are blind by construction",
+    "citations": 27
+   }
+  ],
+  "fetched": "2026-12-31"
+ },
+ "keystone_stars": "1.1k",
+ "contributions": "132,477",
+ "lines_merged": "~4.7M",
+ "open_source": [
+  {
+   "repo": "microsoft/PyRIT",
+   "title": "FIX: Do not report a Cost Amplification failure when an unmeasured reply could have succeeded",
+   "url": "https://github.com/microsoft/PyRIT/pull/5345",
+   "merged": "2027-01-02T20:03:29Z"
+  },
+  {
+   "repo": "embeddings-benchmark/results",
+   "title": "Correct the MTEB(eng, v2) results of jina-embeddings-v2 small and base",
+   "url": "https://github.com/embeddings-benchmark/results/pull/970",
+   "merged": "2027-01-02T16:30:13Z"
+  },
+  {
+   "repo": "neuml/txtai",
+   "title": "Use each query's hybrid weights when scanning a batch",
+   "url": "https://github.com/neuml/txtai/pull/2101",
+   "merged": "2027-01-02T11:51:59Z"
+  },
+  {
+   "repo": "dmlc/xgboost",
+   "title": "[cat] Don't apply `missing` to the categorical columns of a dataframe",
+   "url": "https://github.com/dmlc/xgboost/pull/13051",
+   "merged": "2027-01-02T07:00:49Z"
+  },
+  {
+   "repo": "MiXaiLL76/faster_coco_eval",
+   "title": "fix(core): apply the LVIS per-image detection limit with a default of 300",
+   "url": "https://github.com/MiXaiLL76/faster_coco_eval/pull/152",
+   "merged": "2027-01-01T22:12:06Z"
+  },
+  {
+   "repo": "invoke-ai/InvokeAI",
+   "title": "fix(nodes): add optional alpha multiplication to Apply Mask to Image",
+   "url": "https://github.com/invoke-ai/InvokeAI/pull/10734",
+   "merged": "2027-01-01T15:15:36Z"
+  },
+  {
+   "repo": "HKUDS/DeepTutor",
+   "title": "fix(notebook): preserve native Word equations during DOCX import",
+   "url": "https://github.com/HKUDS/DeepTutor/pull/4221",
+   "merged": "2027-01-01T09:17:48Z"
+  },
+  {
+   "repo": "openclaw/openclaw",
+   "title": "fix: accept debounce:0 in /queue and show it in /status",
+   "url": "https://github.com/openclaw/openclaw/pull/222086",
+   "merged": "2027-01-01T09:02:55Z"
+  },
+  {
+   "repo": "neuml/txtai",
+   "title": "Reject oversized and incomplete downloads in URLRetrieve",
+   "url": "https://github.com/neuml/txtai/pull/2102",
+   "merged": "2026-12-31T17:38:27Z"
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "title": "fix(agent): resolve dataset variables before the Retrieval permission check",
+   "url": "https://github.com/infiniflow/ragflow/pull/24516",
+   "merged": "2026-12-31T05:22:20Z"
+  },
+  {
+   "repo": "harbor-framework/terminal-bench",
+   "title": "fix(wal-recovery-ordering): force the LSN 1 gap in the live-snapshot recovery test",
+   "url": "https://github.com/harbor-framework/terminal-bench/pull/3031",
+   "merged": "2026-12-31T00:18:16Z"
+  },
+  {
+   "repo": "promptfoo/promptfoo",
+   "title": "fix(providers): preserve JSON text in chat prompts",
+   "url": "https://github.com/promptfoo/promptfoo/pull/13603",
+   "merged": "2026-12-30T21:07:50Z"
+  },
+  {
+   "repo": "tw93/Pake",
+   "title": "fix: use visible ICO frames for macOS and Linux app icons",
+   "url": "https://github.com/tw93/Pake/pull/1498",
+   "merged": "2026-12-30T12:01:50Z"
+  },
+  {
+   "repo": "promptfoo/promptfoo",
+   "title": "fix(providers): preserve multi-turn chat prompts on Replicate",
+   "url": "https://github.com/promptfoo/promptfoo/pull/13607",
+   "merged": "2026-12-30T10:55:19Z"
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "title": "fix(dataset): return parsing status counts when listing with include_parsing_status",
+   "url": "https://github.com/infiniflow/ragflow/pull/23328",
+   "merged": "2026-12-30T09:33:50Z"
+  },
+  {
+   "repo": "apache/iceberg-python",
+   "title": "Only read the row filter columns in DataScan.count()",
+   "url": "https://github.com/apache/iceberg-python/pull/5097",
+   "merged": "2026-12-30T04:40:17Z"
+  },
+  {
+   "repo": "bghira/SimpleTuner",
+   "title": "Fix TensorBoard tracker startup with structured settings",
+   "url": "https://github.com/bghira/SimpleTuner/pull/4045",
+   "merged": "2026-12-29T21:39:57Z"
+  },
+  {
+   "repo": "borglab/gtsam",
+   "title": "Preserve dynamically stored bearing-range landmarks in writeG2o",
+   "url": "https://github.com/borglab/gtsam/pull/3103",
+   "merged": "2026-12-29T19:33:18Z"
+  },
+  {
+   "repo": "Unstructured-IO/unstructured",
+   "title": "fix(pdf): read vertical text in order with the fast strategy",
+   "url": "https://github.com/Unstructured-IO/unstructured/pull/5047",
+   "merged": "2026-12-29T18:46:34Z"
+  },
+  {
+   "repo": "xorbitsai/inference",
+   "title": "fix(embedding): use corrected Qwen3 GGUF revisions",
+   "url": "https://github.com/xorbitsai/inference/pull/6930",
+   "merged": "2026-12-29T14:04:40Z"
+  },
+  {
+   "repo": "vllm-project/semantic-router",
+   "title": "[Bug] Return Gemini's thought signature with its tool call",
+   "url": "https://github.com/vllm-project/semantic-router/pull/10111",
+   "merged": "2026-12-29T10:46:08Z"
+  },
+  {
+   "repo": "apache/paimon",
+   "title": "[python][ray] Convert Ray blocks to the table's column types before writing",
+   "url": "https://github.com/apache/paimon/pull/12347",
+   "merged": "2026-12-29T03:39:52Z"
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "title": "fix(parser): keep JSON object keys in the order the file wrote them",
+   "url": "https://github.com/infiniflow/ragflow/pull/23710",
+   "merged": "2026-12-29T03:17:07Z"
+  },
+  {
+   "repo": "borglab/gtsam",
+   "title": "Keep priors and tree edges out of subgraph augmentation",
+   "url": "https://github.com/borglab/gtsam/pull/3093",
+   "merged": "2026-12-29T02:49:34Z"
+  },
+  {
+   "repo": "Unstructured-IO/unstructured",
+   "title": "fix(xlsx): retain requested headers on single-column worksheets",
+   "url": "https://github.com/Unstructured-IO/unstructured/pull/5063",
+   "merged": "2026-12-29T01:43:24Z"
+  },
+  {
+   "repo": "Unstructured-IO/unstructured",
+   "title": "fix(md): preserve autolinks in raw HTML blocks",
+   "url": "https://github.com/Unstructured-IO/unstructured/pull/5059",
+   "merged": "2026-12-29T01:12:03Z"
+  },
+  {
+   "repo": "embeddings-benchmark/mteb",
+   "title": "fix: use the authors' instructions for gte-Qwen2",
+   "url": "https://github.com/embeddings-benchmark/mteb/pull/6612",
+   "merged": "2026-12-28T20:38:45Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(cache): publish completed inference before scoring",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2073",
+   "merged": "2026-12-28T14:11:53Z"
+  },
+  {
+   "repo": "docling-project/docling",
+   "title": "fix(html): close omitted table group end tags",
+   "url": "https://github.com/docling-project/docling/pull/6334",
+   "merged": "2026-12-28T13:49:08Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(task): reuse prepared few-shot prompts for text-only chat",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2067",
+   "merged": "2026-12-28T08:12:43Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(cache): honor explicit response cache database filenames",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2043",
+   "merged": "2026-12-28T08:04:50Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(tasks): preserve chronological subtitle order",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2040",
+   "merged": "2026-12-28T08:04:42Z"
+  },
+  {
+   "repo": "eakmanrq/sqlframe",
+   "title": "fix: respect ignoreNulls=False in nth_value",
+   "url": "https://github.com/eakmanrq/sqlframe/pull/788",
+   "merged": "2026-12-28T05:38:21Z"
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "title": "fix(chat): preserve literal placeholders in retrieved passages",
+   "url": "https://github.com/infiniflow/ragflow/pull/23547",
+   "merged": "2026-12-28T05:27:07Z"
+  },
+  {
+   "repo": "Unstructured-IO/unstructured",
+   "title": "fix(tables): preserve words around control characters in table cells",
+   "url": "https://github.com/Unstructured-IO/unstructured/pull/5069",
+   "merged": "2026-12-28T04:39:36Z"
+  },
+  {
+   "repo": "EvolvingLMMs-Lab/lmms-eval",
+   "title": "fix(mmstar): credit a reply that restates the chosen option",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1992",
+   "merged": "2026-12-28T04:23:25Z"
+  },
+  {
+   "repo": "borglab/gtsam",
+   "title": "Keep 2D edges that follow a FIX or comment line in load2D and readG2o",
+   "url": "https://github.com/borglab/gtsam/pull/3090",
+   "merged": "2026-12-28T03:10:52Z"
+  },
+  {
+   "repo": "unslothai/unsloth-zoo",
+   "title": "train_on_responses_only: train the post-tool answer when the template's own markers are passed by hand",
+   "url": "https://github.com/unslothai/unsloth-zoo/pull/4335",
+   "merged": "2026-12-28T02:18:04Z"
+  },
+  {
+   "repo": "Unstructured-IO/unstructured",
+   "title": "fix(email): decode Base64-wrapped email attachments before partitioning",
+   "url": "https://github.com/Unstructured-IO/unstructured/pull/5060",
+   "merged": "2026-12-27T20:28:32Z"
+  },
+  {
+   "repo": "Unstructured-IO/unstructured",
+   "title": "perf: reuse original elements when reading chunked tables",
+   "url": "https://github.com/Unstructured-IO/unstructured/pull/5061",
+   "merged": "2026-12-27T19:47:13Z"
+  },
+  {
+   "repo": "borglab/gtsam",
+   "title": "Preserve Gaussian information when writing robust g2o pose edges",
+   "url": "https://github.com/borglab/gtsam/pull/3087",
+   "merged": "2026-12-27T19:41:22Z"
+  },
+  {
+   "repo": "xlang-ai/OSWorld",
+   "title": "fix(calc): accept blank rows between the title and first pivot in 30e3e107",
+   "url": "https://github.com/xlang-ai/OSWorld/pull/1036",
+   "merged": "2026-12-27T19:12:20Z"
+  },
+  {
+   "repo": "xlang-ai/OSWorld",
+   "title": "fix(multi_apps): accept the addresses Google Maps shows in d1acdb87",
+   "url": "https://github.com/xlang-ai/OSWorld/pull/1030",
+   "merged": "2026-12-27T19:12:10Z"
+  },
+  {
+   "repo": "borglab/gtsam",
+   "title": "Scale KITTI Python bias noise by the IMU count in each GPS interval",
+   "url": "https://github.com/borglab/gtsam/pull/3088",
+   "merged": "2026-12-27T18:49:13Z"
+  },
+  {
+   "repo": "borglab/gtsam",
+   "title": "Honor robust kernels when reading 3D pose graphs with readG2o",
+   "url": "https://github.com/borglab/gtsam/pull/3082",
+   "merged": "2026-12-27T16:41:13Z"
+  },
+  {
+   "repo": "xlang-ai/OSWorld",
+   "title": "fix(impress): accept the app's own green and blue in three color tasks",
+   "url": "https://github.com/xlang-ai/OSWorld/pull/1022",
+   "merged": "2026-12-27T16:26:39Z"
+  },
+  {
+   "repo": "xlang-ai/OSWorld",
+   "title": "fix(writer): verify the blank page after page one in ecc2413d",
+   "url": "https://github.com/xlang-ai/OSWorld/pull/1039",
+   "merged": "2026-12-27T16:26:32Z"
+  },
+  {
+   "repo": "xlang-ai/OSWorld",
+   "title": "fix(metrics): do not count a heading as an address in task 7ff48d5b",
+   "url": "https://github.com/xlang-ai/OSWorld/pull/1037",
+   "merged": "2026-12-27T16:26:24Z"
+  },
+  {
+   "repo": "xlang-ai/OSWorld",
+   "title": "fix(vscode): accept shortcuts saved by the Keyboard Shortcuts UI",
+   "url": "https://github.com/xlang-ai/OSWorld/pull/1038",
+   "merged": "2026-12-27T16:24:16Z"
+  },
+  {
+   "repo": "mlfoundations/open_clip",
+   "title": "Fix CoCa and MaMMUT generation with older Transformers releases",
+   "url": "https://github.com/mlfoundations/open_clip/pull/1346",
+   "merged": "2026-12-27T15:48:36Z"
+  }
+ ]
+}

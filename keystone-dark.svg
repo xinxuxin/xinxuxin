@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Keystone: a clinical decision-evidence benchmark">
+<style>
+.k{font:700 38px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#e6edf3;letter-spacing:-.8px}
+.d{font:400 22px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#9da7b3}
+.e{font:600 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#9fc2e7;letter-spacing:1.6px}
+.sn{font:700 30px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#e6edf3;letter-spacing:-.5px}
+.sl{font:400 17px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#6e7681}
+.still{display:none}
+@media (prefers-reduced-motion:reduce){.live{display:none}.still{display:inline}}
+.ar{font:400 26px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#6e7681}
+</style>
+<rect x="1" y="1" width="1198" height="248" rx="18" fill="#0d1117" stroke="#30363d"/>
+<g class="live"><g transform="translate(58 62) scale(1.38)">
+<path d="M8.00 74.00 L38.00 74.00 L38.00 100.00 L8.00 100.00 Z" fill="#48484a"/><path d="M82.00 74.00 L112.00 74.00 L112.00 100.00 L82.00 100.00 Z" fill="#48484a"/>
+<g><animateTransform attributeName="transform" type="rotate" values="0.00 23 74;0.00 23 74;3.40 23 74;2.45 23 74;2.92 23 74;2.92 23 74;0.00 23 74;0.00 23 74" keyTimes="0.000;0.222;0.272;0.311;0.344;0.622;0.700;1.000" calcMode="spline" keySplines="0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1" dur="9s" repeatCount="indefinite"/><path d="M38.01 73.39 L8.02 72.55 A52.0 52.0 0 0 0 16.09 46.14 L41.42 62.21 A22.0 22.0 0 0 1 38.01 73.39 Z" fill="#48484a"/><g><animateTransform attributeName="transform" type="rotate" values="0.00 29 53;0.00 29 53;6.50 29 53;4.68 29 53;5.59 29 53;5.59 29 53;0.00 29 53;0.00 29 53" keyTimes="0.000;0.194;0.244;0.283;0.317;0.611;0.689;1.000" calcMode="spline" keySplines="0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1" dur="9s" repeatCount="indefinite"/><path d="M42.34 60.88 L18.25 43.00 A52.0 52.0 0 0 0 40.02 25.99 L51.55 53.69 A22.0 22.0 0 0 1 42.34 60.88 Z" fill="#48484a"/></g></g>
+<g><animateTransform attributeName="transform" type="rotate" values="0.00 97 74;0.00 97 74;-3.40 97 74;-2.45 97 74;-2.92 97 74;-2.92 97 74;0.00 97 74;0.00 97 74" keyTimes="0.000;0.233;0.283;0.322;0.356;0.622;0.700;1.000" calcMode="spline" keySplines="0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1" dur="9s" repeatCount="indefinite"/><path d="M78.58 62.21 L103.91 46.14 A52.0 52.0 0 0 0 111.98 72.55 L81.99 73.39 A22.0 22.0 0 0 1 78.58 62.21 Z" fill="#48484a"/><g><animateTransform attributeName="transform" type="rotate" values="0.00 91 53;0.00 91 53;-6.50 91 53;-4.68 91 53;-5.59 91 53;-5.59 91 53;0.00 91 53;0.00 91 53" keyTimes="0.000;0.206;0.256;0.294;0.328;0.611;0.689;1.000" calcMode="spline" keySplines="0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1" dur="9s" repeatCount="indefinite"/><path d="M68.45 53.69 L79.98 25.99 A52.0 52.0 0 0 0 101.75 43.00 L77.66 60.88 A22.0 22.0 0 0 1 68.45 53.69 Z" fill="#48484a"/></g></g>
+<path d="M53.06 53.12 L42.01 19.91 A57.0 57.0 0 0 0 77.99 19.91 L66.94 53.12 A22.0 22.0 0 0 1 53.06 53.12 Z" fill="none" stroke="#9fc2e7" stroke-width="1.4" stroke-dasharray="1 4" stroke-linecap="round" opacity="0"><animate attributeName="opacity" values="0;0;0.9;0.9;0;0" keyTimes="0.000;0.200;0.278;0.600;0.678;1.000" calcMode="spline" keySplines="0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1" dur="9s" repeatCount="indefinite"/></path>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -21;0 -21;0 0;0 -1.6;0 0;0 0" keyTimes="0.000;0.133;0.244;0.600;0.722;0.744;0.772;1.000" calcMode="spline" keySplines="0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1;0.45 0 0.2 1" dur="9s" repeatCount="indefinite"/><path d="M53.06 53.12 L42.01 19.91 A57.0 57.0 0 0 0 77.99 19.91 L66.94 53.12 A22.0 22.0 0 0 1 53.06 53.12 Z" fill="#f5f5f7"/></g></g></g>
+<g class="still"><g transform="translate(58 62) scale(1.38)">
+<path d="M8.00 74.00 L38.00 74.00 L38.00 100.00 L8.00 100.00 Z" fill="#48484a"/><path d="M82.00 74.00 L112.00 74.00 L112.00 100.00 L82.00 100.00 Z" fill="#48484a"/>
+<g><path d="M38.01 73.39 L8.02 72.55 A52.0 52.0 0 0 0 16.09 46.14 L41.42 62.21 A22.0 22.0 0 0 1 38.01 73.39 Z" fill="#48484a"/><g><path d="M42.34 60.88 L18.25 43.00 A52.0 52.0 0 0 0 40.02 25.99 L51.55 53.69 A22.0 22.0 0 0 1 42.34 60.88 Z" fill="#48484a"/></g></g>
+<g><path d="M78.58 62.21 L103.91 46.14 A52.0 52.0 0 0 0 111.98 72.55 L81.99 73.39 A22.0 22.0 0 0 1 78.58 62.21 Z" fill="#48484a"/><g><path d="M68.45 53.69 L79.98 25.99 A52.0 52.0 0 0 0 101.75 43.00 L77.66 60.88 A22.0 22.0 0 0 1 68.45 53.69 Z" fill="#48484a"/></g></g>
+<path d="M53.06 53.12 L42.01 19.91 A57.0 57.0 0 0 0 77.99 19.91 L66.94 53.12 A22.0 22.0 0 0 1 53.06 53.12 Z" fill="none" stroke="#9fc2e7" stroke-width="1.4" stroke-dasharray="1 4" stroke-linecap="round" opacity="0"></path>
+<g><path d="M53.06 53.12 L42.01 19.91 A57.0 57.0 0 0 0 77.99 19.91 L66.94 53.12 A22.0 22.0 0 0 1 53.06 53.12 Z" fill="#f5f5f7"/></g></g></g>
+<text class="e" x="256" y="62">FEATURED · OPEN-SOURCE BENCHMARK</text>
+<text class="k" x="254" y="108">Keystone</text>
+<text class="d" x="256" y="142">Take away the one fact a clinical answer rests on. Does the AI change its mind?</text>
+<text class="sn" x="256" y="190">7,419</text><text class="sl" x="256" y="215">controlled variants</text><text class="sn" x="476" y="190">1,260</text><text class="sl" x="476" y="215">HealthBench sources</text><text class="sn" x="696" y="190">10</text><text class="sl" x="696" y="215">AI systems tested</text><text class="sn" x="916" y="190">1.1k</text><text class="sl" x="916" y="215">GitHub stars</text>
+<text class="ar" x="1136" y="112" text-anchor="end">↗</text>
+</svg>
